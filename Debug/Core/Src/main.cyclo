@@ -1,0 +1,16 @@
+../Core/Src/main.c:94:7:Calculate_Frequency	15
+../Core/Src/main.c:130:6:Init_Sine_LUT	2
+../Core/Src/main.c:138:9:mixed_sample	5
+../Core/Src/main.c:194:6:USBH_HID_EventCallback	18
+../Core/Src/main.c:277:6:DAC_PowerUp	2
+../Core/Src/main.c:337:8:DAC_PowerDown	2
+../Core/Src/main.c:360:8:HAL_I2S_TxHalfCpltCallback	2
+../Core/Src/main.c:368:8:HAL_I2S_TxCpltCallback	2
+../Core/Src/main.c:383:5:main	3
+../Core/Src/main.c:458:6:SystemClock_Config	3
+../Core/Src/main.c:504:13:MX_I2C1_Init	2
+../Core/Src/main.c:538:13:MX_I2S3_Init	2
+../Core/Src/main.c:572:13:MX_USART2_UART_Init	2
+../Core/Src/main.c:603:13:MX_DMA_Init	1
+../Core/Src/main.c:621:13:MX_GPIO_Init	1
+../Core/Src/main.c:671:6:Error_Handler	1
