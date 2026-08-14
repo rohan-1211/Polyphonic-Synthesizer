@@ -69,14 +69,13 @@ volatile uint8_t shift1 = 0;
 volatile float sampleFrequency = 44100.0f;
 volatile uint16_t Device_Address = 0x94;
 
-Voice voices[MAX_VOICES];
+Voice voices[MAX_VOICES]; //pre-allocated fixed array for tracking active notes
 
 #define BUFFER_SIZE 512
-int16_t audioBuffer[BUFFER_SIZE];
-int16_t I2S_value; //used for single voice
+int16_t audioBuffer[BUFFER_SIZE]; //16-bit audio output RAM buffer read continuously by DMA to feed the DAC/I2S
 
 #define LUT_SIZE 1024
-float sine_lut[LUT_SIZE];
+float sine_lut[LUT_SIZE]; //Pre-computed sine values (-1.0f to +1.0f) to eliminate expensive sinf() math
 
 /* USER CODE END PV */
 
@@ -90,6 +89,8 @@ static void MX_I2S3_Init(void);
 void MX_USB_HOST_Process(void);
 
 /* USER CODE BEGIN PFP */
+
+//function used to map a frequency to a key based on its scancode and if the shift key was pressed (for higher octave)
 
 float Calculate_Frequency(uint8_t scancode, uint8_t shift) {
 
@@ -127,61 +128,47 @@ float Calculate_Frequency(uint8_t scancode, uint8_t shift) {
 
 }
 
+//initialize look up table
+//Pre-calculates one full cycle (0 to 2pi) of a sine wave into RAM.
+
 void Init_Sine_LUT(void) {
-    for (int i = 0; i < LUT_SIZE; i++) {
-        sine_lut[i] = sinf((2.0f * (float)M_PI * (float)i) / (float)LUT_SIZE);
+    for (int i = 0; i < LUT_SIZE; i++) { // Map index 'i' (0 to 1023) to a point on the unit circle (0 to 2*PI radians)
+        sine_lut[i] = sinf((2.0f * (float)M_PI * (float)i) / (float)LUT_SIZE); //Calculate and store sine amplitude (-1.0f to +1.0f) into the lookup table
     }
 }
 
 // function for handling multiple voices
+// Generates a single mixed 16-bit audio sample from all active voices
 
 int16_t mixed_sample(void){
 
-	float mixed_wave = 0.0f;
-	uint8_t active_count = 0;
+	float mixed_wave = 0.0f; //Accumulator for summing wave amplitudes
+	uint8_t active_count = 0; //tracks how many notes are active
 
 	for (int i = 0; i < MAX_VOICES; i++){
 		if (voices[i].active){
-			float step = (voices[i].frequency * (float)LUT_SIZE) / sampleFrequency;
-			voices[i].phase += step;
+			float step = (voices[i].frequency * (float)LUT_SIZE) / sampleFrequency; //calculates how far along we are on wave per sample, converts it to how far we are in LUT array by multiplying by 1024
+			voices[i].phase += step; //add step to update phase position
 
-			if (voices[i].phase >= (float)LUT_SIZE){
+			if (voices[i].phase >= (float)LUT_SIZE){ //if reach end of wave, wrap back around and reset oscillator
 				voices[i].phase -= (float)LUT_SIZE;
 			}
 
-			uint16_t index = (uint16_t)voices[i].phase;
-			mixed_wave += sine_lut[index];
+			uint16_t index = (uint16_t)voices[i].phase; //converts current phase to integer
+			mixed_wave += sine_lut[index]; //fetches precalculated sine amplitude from LUT and adds
 			active_count++;
 		}
 	}
 
-	if (active_count == 0) return 0;
+	if (active_count == 0) return 0; //if no notes are being played, return 0
 
-	mixed_wave = (mixed_wave / (float)active_count);
+	mixed_wave = (mixed_wave / (float)active_count); //averages combined signal to stay in range of -1.0 to 1.0
 
-	return (int16_t)(mixed_wave * 32767.0f);
+	return (int16_t)(mixed_wave * 32767.0f); //converts to 16 bit integer I2S value that the DAC reads
+
 
 }
 
-
-
-//function for a single voice
-
-//int16_t frequency_to_I2S_data(float frequency){
-//
-//	float step = (2.0f * M_PI * frequency) / sampleFrequency;
-//	currentPhase += step;
-//
-//	if (currentPhase > 2.0f * M_PI) { //wrap so stays between 0 and 2 Pi
-//	        currentPhase -= 2.0f * M_PI;
-//	    }
-//
-//	float heightOfWave = sinf(currentPhase); //calculates height of sine wave based on phase
-//
-//	I2S_value = (int16_t)(heightOfWave * 32767.0f); //convert from standardized value to decimal number (-37)
-//
-//	return I2S_value;
-//}
 
 
 /* USER CODE END  */
@@ -212,11 +199,13 @@ void USBH_HID_EventCallback(USBH_HandleTypeDef *phost){
 		else
 			shift1 = 0;
 
+		//deactivate voices who's keys are no longer being pressed
+
 		for (int i = 0; i < MAX_VOICES; i++) {
 			if (voices[i].active) {
 				int still_pressed = 0;
 				for (int k = 0; k < 6; k++) {
-					if (Keyboard_Info->keys[k] == voices[i].scancode) {
+					if (Keyboard_Info->keys[k] == voices[i].scancode) { //check if key is still being pressed
 						still_pressed = 1;
 						break;
 					}
@@ -227,11 +216,10 @@ void USBH_HID_EventCallback(USBH_HandleTypeDef *phost){
 		            }
 		        }
 
-		        // -------------------------------------------------------------
-		        // 2. NOTE-ON CHECK: Allocate new voices for currently pressed keys
-		        // -------------------------------------------------------------
+		       //Allocate new voices for currently pressed keys
+
 		        for (int k = 0; k < 6; k++) {
-		            uint8_t sc = Keyboard_Info->keys[k];
+		            uint8_t sc = Keyboard_Info->keys[k]; //maps the scancode retrieved in keys array of USB host library to a temp variable
 		            if (sc == 0) continue;
 
 		            float freq = Calculate_Frequency(sc, shift1);
@@ -253,7 +241,7 @@ void USBH_HID_EventCallback(USBH_HandleTypeDef *phost){
 		                        if (!voices[i].active) {
 		                            voices[i].scancode = sc;
 		                            voices[i].frequency = freq;
-		                            voices[i].phase = 0.0f; // Reset phase on attack
+		                            voices[i].phase = 0.0f; // Reset phase accumulator
 		                            voices[i].active = 1;
 		                            break;
 		                        }
@@ -282,7 +270,7 @@ void DAC_PowerUp(void){
 	  HAL_Delay(10);
 
 
-  //need to transmit
+  ////need to transmit to DAC for initialization and configuration
 
 	  uint8_t i2c_data[][2] = {
 			  {0x02, 0x01}, //power control 1 register
@@ -319,20 +307,20 @@ void DAC_PowerUp(void){
 
 
 	  for (int i = 0; i < (sizeof(i2c_data) / sizeof(i2c_data[0])); i++) {
-		  HAL_I2C_Master_Transmit(&hi2c1, Device_Address, i2c_data[i], 2, HAL_MAX_DELAY);
+		  HAL_I2C_Master_Transmit(&hi2c1, Device_Address, i2c_data[i], 2, HAL_MAX_DELAY); //transmit data to DAC
 	  }
 
 	  //apply Mclk of 11.2896 here after
-	  HAL_I2S_Transmit_DMA(&hi2s3, (uint16_t*)audioBuffer, 512);
+	  HAL_I2S_Transmit_DMA(&hi2s3, (uint16_t*)audioBuffer, 512); //starts I2S peripheral and DMA to continuously send I2S data from audioBuffer to DAC (partitioned into ping pong buffering)
 
 
 	  uint8_t wake_up[][2] = {{0x02, 0x9E}};
-	  HAL_I2C_Master_Transmit(&hi2c1, Device_Address, wake_up[0], 2, HAL_MAX_DELAY);
+	  HAL_I2C_Master_Transmit(&hi2c1, Device_Address, wake_up[0], 2, HAL_MAX_DELAY); //specifically tells the power control to turn on DAC output and unmute
 
 
   }
 
-// power down (NEED TO MOVE THIS, or have it as a separate function)
+// power down
 
   void DAC_PowerDown(void){
 
@@ -449,6 +437,7 @@ int main(void)
     /* USER CODE BEGIN 3 */
   }
   /* USER CODE END 3 */
+   DAC_PowerDown();
 }
 
 /**

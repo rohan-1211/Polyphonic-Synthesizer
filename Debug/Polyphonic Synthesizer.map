@@ -183,8 +183,6 @@ Discarded input sections
  .text          0x00000000        0x0 ./Core/Src/main.o
  .data          0x00000000        0x0 ./Core/Src/main.o
  .bss           0x00000000        0x0 ./Core/Src/main.o
- .bss.I2S_value
-                0x00000000        0x2 ./Core/Src/main.o
  .text.DAC_PowerDown
                 0x00000000       0x98 ./Core/Src/main.o
  .group         0x00000000        0xc ./Core/Src/stm32f4xx_hal_msp.o
@@ -5296,7 +5294,7 @@ LOAD C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.exte
                 0x08000000                g_pfnVectors
                 0x08000188                        . = ALIGN (0x4)
 
-.text           0x08000190     0xc644
+.text           0x08000190     0xc7bc
                 0x08000190                        . = ALIGN (0x4)
  *(.text)
  .text          0x08000190       0x40 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
@@ -5320,901 +5318,908 @@ LOAD C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.exte
                 0x08000744      0x178 ./Core/Src/main.o
                 0x08000744                mixed_sample
  .text.USBH_HID_EventCallback
-                0x080008bc      0x228 ./Core/Src/main.o
+                0x080008bc      0x2b4 ./Core/Src/main.o
                 0x080008bc                USBH_HID_EventCallback
  .text.DAC_PowerUp
-                0x08000ae4       0xb8 ./Core/Src/main.o
-                0x08000ae4                DAC_PowerUp
+                0x08000b70       0xb8 ./Core/Src/main.o
+                0x08000b70                DAC_PowerUp
  .text.HAL_I2S_TxHalfCpltCallback
-                0x08000b9c       0x48 ./Core/Src/main.o
-                0x08000b9c                HAL_I2S_TxHalfCpltCallback
+                0x08000c28       0x48 ./Core/Src/main.o
+                0x08000c28                HAL_I2S_TxHalfCpltCallback
  .text.HAL_I2S_TxCpltCallback
-                0x08000be4       0x4c ./Core/Src/main.o
-                0x08000be4                HAL_I2S_TxCpltCallback
- .text.main     0x08000c30       0xcc ./Core/Src/main.o
-                0x08000c30                main
+                0x08000c70       0x4c ./Core/Src/main.o
+                0x08000c70                HAL_I2S_TxCpltCallback
+ .text.main     0x08000cbc      0x1b8 ./Core/Src/main.o
+                0x08000cbc                main
  .text.SystemClock_Config
-                0x08000cfc       0xd4 ./Core/Src/main.o
-                0x08000cfc                SystemClock_Config
+                0x08000e74       0xd4 ./Core/Src/main.o
+                0x08000e74                SystemClock_Config
  .text.MX_I2C1_Init
-                0x08000dd0       0x5c ./Core/Src/main.o
+                0x08000f48       0x5c ./Core/Src/main.o
  .text.MX_I2S3_Init
-                0x08000e2c       0x5c ./Core/Src/main.o
+                0x08000fa4       0x5c ./Core/Src/main.o
  .text.MX_USART2_UART_Init
-                0x08000e88       0x54 ./Core/Src/main.o
+                0x08001000       0x54 ./Core/Src/main.o
  .text.MX_DMA_Init
-                0x08000edc       0x40 ./Core/Src/main.o
+                0x08001054       0x40 ./Core/Src/main.o
  .text.MX_GPIO_Init
-                0x08000f1c      0x108 ./Core/Src/main.o
+                0x08001094      0x108 ./Core/Src/main.o
  .text.Error_Handler
-                0x08001024        0xc ./Core/Src/main.o
-                0x08001024                Error_Handler
+                0x0800119c        0xc ./Core/Src/main.o
+                0x0800119c                Error_Handler
  .text.HAL_MspInit
-                0x08001030       0x50 ./Core/Src/stm32f4xx_hal_msp.o
-                0x08001030                HAL_MspInit
+                0x080011a8       0x50 ./Core/Src/stm32f4xx_hal_msp.o
+                0x080011a8                HAL_MspInit
  .text.HAL_I2C_MspInit
-                0x08001080       0x90 ./Core/Src/stm32f4xx_hal_msp.o
-                0x08001080                HAL_I2C_MspInit
+                0x080011f8       0x90 ./Core/Src/stm32f4xx_hal_msp.o
+                0x080011f8                HAL_I2C_MspInit
  .text.HAL_I2S_MspInit
-                0x08001110      0x16c ./Core/Src/stm32f4xx_hal_msp.o
-                0x08001110                HAL_I2S_MspInit
+                0x08001288      0x16c ./Core/Src/stm32f4xx_hal_msp.o
+                0x08001288                HAL_I2S_MspInit
  .text.HAL_UART_MspInit
-                0x0800127c       0x90 ./Core/Src/stm32f4xx_hal_msp.o
-                0x0800127c                HAL_UART_MspInit
+                0x080013f4       0x90 ./Core/Src/stm32f4xx_hal_msp.o
+                0x080013f4                HAL_UART_MspInit
  .text.NMI_Handler
-                0x0800130c        0x8 ./Core/Src/stm32f4xx_it.o
-                0x0800130c                NMI_Handler
+                0x08001484        0x8 ./Core/Src/stm32f4xx_it.o
+                0x08001484                NMI_Handler
  .text.HardFault_Handler
-                0x08001314        0x8 ./Core/Src/stm32f4xx_it.o
-                0x08001314                HardFault_Handler
+                0x0800148c        0x8 ./Core/Src/stm32f4xx_it.o
+                0x0800148c                HardFault_Handler
  .text.MemManage_Handler
-                0x0800131c        0x8 ./Core/Src/stm32f4xx_it.o
-                0x0800131c                MemManage_Handler
+                0x08001494        0x8 ./Core/Src/stm32f4xx_it.o
+                0x08001494                MemManage_Handler
  .text.BusFault_Handler
-                0x08001324        0x8 ./Core/Src/stm32f4xx_it.o
-                0x08001324                BusFault_Handler
+                0x0800149c        0x8 ./Core/Src/stm32f4xx_it.o
+                0x0800149c                BusFault_Handler
  .text.UsageFault_Handler
-                0x0800132c        0x8 ./Core/Src/stm32f4xx_it.o
-                0x0800132c                UsageFault_Handler
+                0x080014a4        0x8 ./Core/Src/stm32f4xx_it.o
+                0x080014a4                UsageFault_Handler
  .text.SVC_Handler
-                0x08001334        0xe ./Core/Src/stm32f4xx_it.o
-                0x08001334                SVC_Handler
+                0x080014ac        0xe ./Core/Src/stm32f4xx_it.o
+                0x080014ac                SVC_Handler
  .text.DebugMon_Handler
-                0x08001342        0xe ./Core/Src/stm32f4xx_it.o
-                0x08001342                DebugMon_Handler
+                0x080014ba        0xe ./Core/Src/stm32f4xx_it.o
+                0x080014ba                DebugMon_Handler
  .text.PendSV_Handler
-                0x08001350        0xe ./Core/Src/stm32f4xx_it.o
-                0x08001350                PendSV_Handler
+                0x080014c8        0xe ./Core/Src/stm32f4xx_it.o
+                0x080014c8                PendSV_Handler
  .text.SysTick_Handler
-                0x0800135e        0xc ./Core/Src/stm32f4xx_it.o
-                0x0800135e                SysTick_Handler
- *fill*         0x0800136a        0x2 
+                0x080014d6        0xc ./Core/Src/stm32f4xx_it.o
+                0x080014d6                SysTick_Handler
+ *fill*         0x080014e2        0x2 
  .text.DMA1_Stream5_IRQHandler
-                0x0800136c       0x14 ./Core/Src/stm32f4xx_it.o
-                0x0800136c                DMA1_Stream5_IRQHandler
+                0x080014e4       0x14 ./Core/Src/stm32f4xx_it.o
+                0x080014e4                DMA1_Stream5_IRQHandler
  .text.OTG_FS_IRQHandler
-                0x08001380       0x14 ./Core/Src/stm32f4xx_it.o
-                0x08001380                OTG_FS_IRQHandler
- .text._sbrk    0x08001394       0x6c ./Core/Src/sysmem.o
-                0x08001394                _sbrk
+                0x080014f8       0x14 ./Core/Src/stm32f4xx_it.o
+                0x080014f8                OTG_FS_IRQHandler
+ .text._sbrk    0x0800150c       0x6c ./Core/Src/sysmem.o
+                0x0800150c                _sbrk
  .text.SystemInit
-                0x08001400       0x24 ./Core/Src/system_stm32f4xx.o
-                0x08001400                SystemInit
+                0x08001578       0x24 ./Core/Src/system_stm32f4xx.o
+                0x08001578                SystemInit
  .text.Reset_Handler
-                0x08001424       0x50 ./Core/Startup/startup_stm32f407vgtx.o
-                0x08001424                Reset_Handler
+                0x0800159c       0x50 ./Core/Startup/startup_stm32f407vgtx.o
+                0x0800159c                Reset_Handler
  .text.Default_Handler
-                0x08001474        0x2 ./Core/Startup/startup_stm32f407vgtx.o
-                0x08001474                RTC_Alarm_IRQHandler
-                0x08001474                HASH_RNG_IRQHandler
-                0x08001474                EXTI2_IRQHandler
-                0x08001474                TIM8_CC_IRQHandler
-                0x08001474                TIM1_CC_IRQHandler
-                0x08001474                DMA2_Stream5_IRQHandler
-                0x08001474                PVD_IRQHandler
-                0x08001474                SDIO_IRQHandler
-                0x08001474                TAMP_STAMP_IRQHandler
-                0x08001474                CAN2_RX1_IRQHandler
-                0x08001474                EXTI3_IRQHandler
-                0x08001474                TIM8_TRG_COM_TIM14_IRQHandler
-                0x08001474                TIM1_UP_TIM10_IRQHandler
-                0x08001474                TIM8_UP_TIM13_IRQHandler
-                0x08001474                I2C3_ER_IRQHandler
-                0x08001474                EXTI0_IRQHandler
-                0x08001474                I2C2_EV_IRQHandler
-                0x08001474                DMA1_Stream2_IRQHandler
-                0x08001474                CAN1_RX0_IRQHandler
-                0x08001474                FPU_IRQHandler
-                0x08001474                OTG_HS_WKUP_IRQHandler
-                0x08001474                CAN2_SCE_IRQHandler
-                0x08001474                DMA2_Stream2_IRQHandler
-                0x08001474                SPI1_IRQHandler
-                0x08001474                TIM6_DAC_IRQHandler
-                0x08001474                TIM1_BRK_TIM9_IRQHandler
-                0x08001474                DCMI_IRQHandler
-                0x08001474                CAN2_RX0_IRQHandler
-                0x08001474                DMA2_Stream3_IRQHandler
-                0x08001474                USART6_IRQHandler
-                0x08001474                USART3_IRQHandler
-                0x08001474                CAN1_RX1_IRQHandler
-                0x08001474                UART5_IRQHandler
-                0x08001474                DMA2_Stream0_IRQHandler
-                0x08001474                TIM4_IRQHandler
-                0x08001474                I2C1_EV_IRQHandler
-                0x08001474                DMA1_Stream6_IRQHandler
-                0x08001474                DMA1_Stream1_IRQHandler
-                0x08001474                UART4_IRQHandler
-                0x08001474                TIM3_IRQHandler
-                0x08001474                RCC_IRQHandler
-                0x08001474                TIM8_BRK_TIM12_IRQHandler
-                0x08001474                Default_Handler
-                0x08001474                EXTI15_10_IRQHandler
-                0x08001474                ADC_IRQHandler
-                0x08001474                DMA1_Stream7_IRQHandler
-                0x08001474                TIM7_IRQHandler
-                0x08001474                CAN2_TX_IRQHandler
-                0x08001474                TIM5_IRQHandler
-                0x08001474                DMA2_Stream7_IRQHandler
-                0x08001474                I2C3_EV_IRQHandler
-                0x08001474                EXTI9_5_IRQHandler
-                0x08001474                RTC_WKUP_IRQHandler
-                0x08001474                ETH_WKUP_IRQHandler
-                0x08001474                SPI2_IRQHandler
-                0x08001474                OTG_HS_EP1_IN_IRQHandler
-                0x08001474                DMA1_Stream0_IRQHandler
-                0x08001474                CAN1_TX_IRQHandler
-                0x08001474                EXTI4_IRQHandler
-                0x08001474                FSMC_IRQHandler
-                0x08001474                ETH_IRQHandler
-                0x08001474                OTG_HS_EP1_OUT_IRQHandler
-                0x08001474                WWDG_IRQHandler
-                0x08001474                TIM2_IRQHandler
-                0x08001474                OTG_FS_WKUP_IRQHandler
-                0x08001474                TIM1_TRG_COM_TIM11_IRQHandler
-                0x08001474                OTG_HS_IRQHandler
-                0x08001474                EXTI1_IRQHandler
-                0x08001474                USART2_IRQHandler
-                0x08001474                I2C2_ER_IRQHandler
-                0x08001474                DMA2_Stream1_IRQHandler
-                0x08001474                CAN1_SCE_IRQHandler
-                0x08001474                FLASH_IRQHandler
-                0x08001474                DMA2_Stream4_IRQHandler
-                0x08001474                USART1_IRQHandler
-                0x08001474                SPI3_IRQHandler
-                0x08001474                DMA1_Stream4_IRQHandler
-                0x08001474                I2C1_ER_IRQHandler
-                0x08001474                DMA2_Stream6_IRQHandler
-                0x08001474                DMA1_Stream3_IRQHandler
- *fill*         0x08001476        0x2 
+                0x080015ec        0x2 ./Core/Startup/startup_stm32f407vgtx.o
+                0x080015ec                RTC_Alarm_IRQHandler
+                0x080015ec                HASH_RNG_IRQHandler
+                0x080015ec                EXTI2_IRQHandler
+                0x080015ec                TIM8_CC_IRQHandler
+                0x080015ec                TIM1_CC_IRQHandler
+                0x080015ec                DMA2_Stream5_IRQHandler
+                0x080015ec                PVD_IRQHandler
+                0x080015ec                SDIO_IRQHandler
+                0x080015ec                TAMP_STAMP_IRQHandler
+                0x080015ec                CAN2_RX1_IRQHandler
+                0x080015ec                EXTI3_IRQHandler
+                0x080015ec                TIM8_TRG_COM_TIM14_IRQHandler
+                0x080015ec                TIM1_UP_TIM10_IRQHandler
+                0x080015ec                TIM8_UP_TIM13_IRQHandler
+                0x080015ec                I2C3_ER_IRQHandler
+                0x080015ec                EXTI0_IRQHandler
+                0x080015ec                I2C2_EV_IRQHandler
+                0x080015ec                DMA1_Stream2_IRQHandler
+                0x080015ec                CAN1_RX0_IRQHandler
+                0x080015ec                FPU_IRQHandler
+                0x080015ec                OTG_HS_WKUP_IRQHandler
+                0x080015ec                CAN2_SCE_IRQHandler
+                0x080015ec                DMA2_Stream2_IRQHandler
+                0x080015ec                SPI1_IRQHandler
+                0x080015ec                TIM6_DAC_IRQHandler
+                0x080015ec                TIM1_BRK_TIM9_IRQHandler
+                0x080015ec                DCMI_IRQHandler
+                0x080015ec                CAN2_RX0_IRQHandler
+                0x080015ec                DMA2_Stream3_IRQHandler
+                0x080015ec                USART6_IRQHandler
+                0x080015ec                USART3_IRQHandler
+                0x080015ec                CAN1_RX1_IRQHandler
+                0x080015ec                UART5_IRQHandler
+                0x080015ec                DMA2_Stream0_IRQHandler
+                0x080015ec                TIM4_IRQHandler
+                0x080015ec                I2C1_EV_IRQHandler
+                0x080015ec                DMA1_Stream6_IRQHandler
+                0x080015ec                DMA1_Stream1_IRQHandler
+                0x080015ec                UART4_IRQHandler
+                0x080015ec                TIM3_IRQHandler
+                0x080015ec                RCC_IRQHandler
+                0x080015ec                TIM8_BRK_TIM12_IRQHandler
+                0x080015ec                Default_Handler
+                0x080015ec                EXTI15_10_IRQHandler
+                0x080015ec                ADC_IRQHandler
+                0x080015ec                DMA1_Stream7_IRQHandler
+                0x080015ec                TIM7_IRQHandler
+                0x080015ec                CAN2_TX_IRQHandler
+                0x080015ec                TIM5_IRQHandler
+                0x080015ec                DMA2_Stream7_IRQHandler
+                0x080015ec                I2C3_EV_IRQHandler
+                0x080015ec                EXTI9_5_IRQHandler
+                0x080015ec                RTC_WKUP_IRQHandler
+                0x080015ec                ETH_WKUP_IRQHandler
+                0x080015ec                SPI2_IRQHandler
+                0x080015ec                OTG_HS_EP1_IN_IRQHandler
+                0x080015ec                DMA1_Stream0_IRQHandler
+                0x080015ec                CAN1_TX_IRQHandler
+                0x080015ec                EXTI4_IRQHandler
+                0x080015ec                FSMC_IRQHandler
+                0x080015ec                ETH_IRQHandler
+                0x080015ec                OTG_HS_EP1_OUT_IRQHandler
+                0x080015ec                WWDG_IRQHandler
+                0x080015ec                TIM2_IRQHandler
+                0x080015ec                OTG_FS_WKUP_IRQHandler
+                0x080015ec                TIM1_TRG_COM_TIM11_IRQHandler
+                0x080015ec                OTG_HS_IRQHandler
+                0x080015ec                EXTI1_IRQHandler
+                0x080015ec                USART2_IRQHandler
+                0x080015ec                I2C2_ER_IRQHandler
+                0x080015ec                DMA2_Stream1_IRQHandler
+                0x080015ec                CAN1_SCE_IRQHandler
+                0x080015ec                FLASH_IRQHandler
+                0x080015ec                DMA2_Stream4_IRQHandler
+                0x080015ec                USART1_IRQHandler
+                0x080015ec                SPI3_IRQHandler
+                0x080015ec                DMA1_Stream4_IRQHandler
+                0x080015ec                I2C1_ER_IRQHandler
+                0x080015ec                DMA2_Stream6_IRQHandler
+                0x080015ec                DMA1_Stream3_IRQHandler
+ *fill*         0x080015ee        0x2 
  .text.HAL_Init
-                0x08001478       0x44 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.o
-                0x08001478                HAL_Init
+                0x080015f0       0x44 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.o
+                0x080015f0                HAL_Init
  .text.HAL_InitTick
-                0x080014bc       0x60 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.o
-                0x080014bc                HAL_InitTick
+                0x08001634       0x60 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.o
+                0x08001634                HAL_InitTick
  .text.HAL_IncTick
-                0x0800151c       0x28 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.o
-                0x0800151c                HAL_IncTick
+                0x08001694       0x28 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.o
+                0x08001694                HAL_IncTick
  .text.HAL_GetTick
-                0x08001544       0x18 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.o
-                0x08001544                HAL_GetTick
+                0x080016bc       0x18 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.o
+                0x080016bc                HAL_GetTick
  .text.HAL_Delay
-                0x0800155c       0x48 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.o
-                0x0800155c                HAL_Delay
+                0x080016d4       0x48 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.o
+                0x080016d4                HAL_Delay
  .text.__NVIC_SetPriorityGrouping
-                0x080015a4       0x48 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o
+                0x0800171c       0x48 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o
  .text.__NVIC_GetPriorityGrouping
-                0x080015ec       0x1c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o
+                0x08001764       0x1c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o
  .text.__NVIC_EnableIRQ
-                0x08001608       0x3c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o
+                0x08001780       0x3c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o
  .text.__NVIC_SetPriority
-                0x08001644       0x54 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o
+                0x080017bc       0x54 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o
  .text.NVIC_EncodePriority
-                0x08001698       0x66 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o
- *fill*         0x080016fe        0x2 
+                0x08001810       0x66 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o
+ *fill*         0x08001876        0x2 
  .text.SysTick_Config
-                0x08001700       0x44 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o
+                0x08001878       0x44 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o
  .text.HAL_NVIC_SetPriorityGrouping
-                0x08001744       0x16 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o
-                0x08001744                HAL_NVIC_SetPriorityGrouping
+                0x080018bc       0x16 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o
+                0x080018bc                HAL_NVIC_SetPriorityGrouping
  .text.HAL_NVIC_SetPriority
-                0x0800175a       0x38 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o
-                0x0800175a                HAL_NVIC_SetPriority
+                0x080018d2       0x38 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o
+                0x080018d2                HAL_NVIC_SetPriority
  .text.HAL_NVIC_EnableIRQ
-                0x08001792       0x1c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o
-                0x08001792                HAL_NVIC_EnableIRQ
+                0x0800190a       0x1c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o
+                0x0800190a                HAL_NVIC_EnableIRQ
  .text.HAL_SYSTICK_Config
-                0x080017ae       0x18 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o
-                0x080017ae                HAL_SYSTICK_Config
- *fill*         0x080017c6        0x2 
+                0x08001926       0x18 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o
+                0x08001926                HAL_SYSTICK_Config
+ *fill*         0x0800193e        0x2 
  .text.HAL_DMA_Init
-                0x080017c8      0x15c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.o
-                0x080017c8                HAL_DMA_Init
+                0x08001940      0x15c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.o
+                0x08001940                HAL_DMA_Init
  .text.HAL_DMA_Start_IT
-                0x08001924       0xb0 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.o
-                0x08001924                HAL_DMA_Start_IT
+                0x08001a9c       0xb0 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.o
+                0x08001a9c                HAL_DMA_Start_IT
  .text.HAL_DMA_IRQHandler
-                0x080019d4      0x314 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.o
-                0x080019d4                HAL_DMA_IRQHandler
+                0x08001b4c      0x314 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.o
+                0x08001b4c                HAL_DMA_IRQHandler
  .text.DMA_SetConfig
-                0x08001ce8       0x5c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.o
+                0x08001e60       0x5c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.o
  .text.DMA_CalcBaseAndBitshift
-                0x08001d44       0x6c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.o
+                0x08001ebc       0x6c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.o
  .text.DMA_CheckFifoParam
-                0x08001db0       0xf8 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.o
+                0x08001f28       0xf8 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.o
  .text.HAL_GPIO_Init
-                0x08001ea8      0x338 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.o
-                0x08001ea8                HAL_GPIO_Init
+                0x08002020      0x338 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.o
+                0x08002020                HAL_GPIO_Init
  .text.HAL_GPIO_WritePin
-                0x080021e0       0x32 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.o
-                0x080021e0                HAL_GPIO_WritePin
+                0x08002358       0x32 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.o
+                0x08002358                HAL_GPIO_WritePin
  .text.HAL_HCD_Init
-                0x08002212       0xce ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
-                0x08002212                HAL_HCD_Init
+                0x0800238a       0xce ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
+                0x0800238a                HAL_HCD_Init
  .text.HAL_HCD_HC_Init
-                0x080022e0      0x170 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
-                0x080022e0                HAL_HCD_HC_Init
+                0x08002458      0x170 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
+                0x08002458                HAL_HCD_HC_Init
  .text.HAL_HCD_HC_SubmitRequest
-                0x08002450      0x33c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
-                0x08002450                HAL_HCD_HC_SubmitRequest
+                0x080025c8      0x33c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
+                0x080025c8                HAL_HCD_HC_SubmitRequest
  .text.HAL_HCD_IRQHandler
-                0x0800278c      0x220 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
-                0x0800278c                HAL_HCD_IRQHandler
+                0x08002904      0x220 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
+                0x08002904                HAL_HCD_IRQHandler
  .text.HAL_HCD_Start
-                0x080029ac       0x46 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
-                0x080029ac                HAL_HCD_Start
+                0x08002b24       0x46 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
+                0x08002b24                HAL_HCD_Start
  .text.HAL_HCD_Stop
-                0x080029f2       0x3a ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
-                0x080029f2                HAL_HCD_Stop
+                0x08002b6a       0x3a ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
+                0x08002b6a                HAL_HCD_Stop
  .text.HAL_HCD_ResetPort
-                0x08002a2c       0x1c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
-                0x08002a2c                HAL_HCD_ResetPort
+                0x08002ba4       0x1c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
+                0x08002ba4                HAL_HCD_ResetPort
  .text.HAL_HCD_HC_GetURBState
-                0x08002a48       0x2a ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
-                0x08002a48                HAL_HCD_HC_GetURBState
+                0x08002bc0       0x2a ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
+                0x08002bc0                HAL_HCD_HC_GetURBState
  .text.HAL_HCD_HC_GetXferCount
-                0x08002a72       0x2a ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
-                0x08002a72                HAL_HCD_HC_GetXferCount
+                0x08002bea       0x2a ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
+                0x08002bea                HAL_HCD_HC_GetXferCount
  .text.HAL_HCD_GetCurrentFrame
-                0x08002a9c       0x1c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
-                0x08002a9c                HAL_HCD_GetCurrentFrame
+                0x08002c14       0x1c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
+                0x08002c14                HAL_HCD_GetCurrentFrame
  .text.HAL_HCD_GetCurrentSpeed
-                0x08002ab8       0x1c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
-                0x08002ab8                HAL_HCD_GetCurrentSpeed
+                0x08002c30       0x1c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
+                0x08002c30                HAL_HCD_GetCurrentSpeed
  .text.HAL_HCD_HC_ClearHubInfo
-                0x08002ad4       0x6a ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
-                0x08002ad4                HAL_HCD_HC_ClearHubInfo
+                0x08002c4c       0x6a ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
+                0x08002c4c                HAL_HCD_HC_ClearHubInfo
  .text.HCD_HC_IN_IRQHandler
-                0x08002b3e      0xcd2 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
+                0x08002cb6      0xcd2 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
  .text.HCD_HC_OUT_IRQHandler
-                0x08003810      0x97e ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
+                0x08003988      0x97e ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
  .text.HCD_RXQLVL_IRQHandler
-                0x0800418e      0x1be ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
+                0x08004306      0x1be ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
  .text.HCD_Port_IRQHandler
-                0x0800434c       0xe6 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
- *fill*         0x08004432        0x2 
+                0x080044c4       0xe6 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
+ *fill*         0x080045aa        0x2 
  .text.HAL_I2C_Init
-                0x08004434      0x288 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.o
-                0x08004434                HAL_I2C_Init
+                0x080045ac      0x288 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.o
+                0x080045ac                HAL_I2C_Init
  .text.HAL_I2C_Master_Transmit
-                0x080046bc      0x1fc ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.o
-                0x080046bc                HAL_I2C_Master_Transmit
+                0x08004834      0x1fc ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.o
+                0x08004834                HAL_I2C_Master_Transmit
  .text.I2C_MasterRequestWrite
-                0x080048b8      0x104 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.o
+                0x08004a30      0x104 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.o
  .text.I2C_WaitOnFlagUntilTimeout
-                0x080049bc       0xf4 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.o
+                0x08004b34       0xf4 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.o
  .text.I2C_WaitOnMasterAddressFlagUntilTimeout
-                0x08004ab0      0x140 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.o
+                0x08004c28      0x140 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.o
  .text.I2C_WaitOnTXEFlagUntilTimeout
-                0x08004bf0       0x90 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.o
+                0x08004d68       0x90 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.o
  .text.I2C_WaitOnBTFFlagUntilTimeout
-                0x08004c80       0x90 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.o
+                0x08004df8       0x90 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.o
  .text.I2C_IsAcknowledgeFailed
-                0x08004d10       0x5e ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.o
- *fill*         0x08004d6e        0x2 
+                0x08004e88       0x5e ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.o
+ *fill*         0x08004ee6        0x2 
  .text.HAL_I2S_Init
-                0x08004d70      0x280 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s.o
-                0x08004d70                HAL_I2S_Init
+                0x08004ee8      0x280 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s.o
+                0x08004ee8                HAL_I2S_Init
  .text.HAL_I2S_Transmit_DMA
-                0x08004ff0      0x148 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s.o
-                0x08004ff0                HAL_I2S_Transmit_DMA
+                0x08005168      0x148 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s.o
+                0x08005168                HAL_I2S_Transmit_DMA
  .text.HAL_I2S_RxCpltCallback
-                0x08005138       0x14 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s.o
-                0x08005138                HAL_I2S_RxCpltCallback
+                0x080052b0       0x14 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s.o
+                0x080052b0                HAL_I2S_RxCpltCallback
  .text.HAL_I2S_ErrorCallback
-                0x0800514c       0x14 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s.o
-                0x0800514c                HAL_I2S_ErrorCallback
+                0x080052c4       0x14 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s.o
+                0x080052c4                HAL_I2S_ErrorCallback
  .text.I2S_DMATxCplt
-                0x08005160       0x42 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s.o
+                0x080052d8       0x42 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s.o
  .text.I2S_DMATxHalfCplt
-                0x080051a2       0x1c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s.o
+                0x0800531a       0x1c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s.o
  .text.I2S_DMAError
-                0x080051be       0x4c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s.o
+                0x08005336       0x4c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s.o
  .text.I2S_Transmit_IT
-                0x0800520a       0x5c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s.o
+                0x08005382       0x5c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s.o
  .text.I2S_Receive_IT
-                0x08005266       0x5e ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s.o
+                0x080053de       0x5e ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s.o
  .text.I2S_IRQHandler
-                0x080052c4      0x114 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s.o
+                0x0800543c      0x114 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s.o
  .text.HAL_I2SEx_FullDuplex_IRQHandler
-                0x080053d8      0x2a8 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s_ex.o
-                0x080053d8                HAL_I2SEx_FullDuplex_IRQHandler
+                0x08005550      0x2a8 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s_ex.o
+                0x08005550                HAL_I2SEx_FullDuplex_IRQHandler
  .text.HAL_I2SEx_TxRxCpltCallback
-                0x08005680       0x14 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s_ex.o
-                0x08005680                HAL_I2SEx_TxRxCpltCallback
+                0x080057f8       0x14 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s_ex.o
+                0x080057f8                HAL_I2SEx_TxRxCpltCallback
  .text.I2SEx_TxISR_I2S
-                0x08005694       0x62 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s_ex.o
- *fill*         0x080056f6        0x2 
+                0x0800580c       0x62 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s_ex.o
+ *fill*         0x0800586e        0x2 
  .text.I2SEx_TxISR_I2SExt
-                0x080056f8       0x98 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s_ex.o
+                0x08005870       0x98 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s_ex.o
  .text.I2SEx_RxISR_I2S
-                0x08005790       0x64 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s_ex.o
+                0x08005908       0x64 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s_ex.o
  .text.I2SEx_RxISR_I2SExt
-                0x080057f4       0x98 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s_ex.o
+                0x0800596c       0x98 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s_ex.o
  .text.HAL_RCC_OscConfig
-                0x0800588c      0x4f0 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.o
-                0x0800588c                HAL_RCC_OscConfig
+                0x08005a04      0x4f0 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.o
+                0x08005a04                HAL_RCC_OscConfig
  .text.HAL_RCC_ClockConfig
-                0x08005d7c      0x1cc ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.o
-                0x08005d7c                HAL_RCC_ClockConfig
+                0x08005ef4      0x1cc ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.o
+                0x08005ef4                HAL_RCC_ClockConfig
  .text.HAL_RCC_GetSysClockFreq
-                0x08005f48      0x20c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.o
-                0x08005f48                HAL_RCC_GetSysClockFreq
+                0x080060c0      0x20c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.o
+                0x080060c0                HAL_RCC_GetSysClockFreq
  .text.HAL_RCC_GetHCLKFreq
-                0x08006154       0x18 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.o
-                0x08006154                HAL_RCC_GetHCLKFreq
+                0x080062cc       0x18 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.o
+                0x080062cc                HAL_RCC_GetHCLKFreq
  .text.HAL_RCC_GetPCLK1Freq
-                0x0800616c       0x28 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.o
-                0x0800616c                HAL_RCC_GetPCLK1Freq
+                0x080062e4       0x28 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.o
+                0x080062e4                HAL_RCC_GetPCLK1Freq
  .text.HAL_RCC_GetPCLK2Freq
-                0x08006194       0x28 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.o
-                0x08006194                HAL_RCC_GetPCLK2Freq
+                0x0800630c       0x28 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.o
+                0x0800630c                HAL_RCC_GetPCLK2Freq
  .text.HAL_RCCEx_PeriphCLKConfig
-                0x080061bc      0x1c4 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.o
-                0x080061bc                HAL_RCCEx_PeriphCLKConfig
+                0x08006334      0x1c4 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.o
+                0x08006334                HAL_RCCEx_PeriphCLKConfig
  .text.HAL_RCCEx_GetPeriphCLKFreq
-                0x08006380       0xc0 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.o
-                0x08006380                HAL_RCCEx_GetPeriphCLKFreq
+                0x080064f8       0xc0 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.o
+                0x080064f8                HAL_RCCEx_GetPeriphCLKFreq
  .text.HAL_UART_Init
-                0x08006440       0xa0 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.o
-                0x08006440                HAL_UART_Init
+                0x080065b8       0xa0 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.o
+                0x080065b8                HAL_UART_Init
  .text.UART_SetConfig
-                0x080064e0      0x4e8 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.o
+                0x08006658      0x4e8 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.o
  .text.USB_CoreInit
-                0x080069c8       0xc8 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
-                0x080069c8                USB_CoreInit
+                0x08006b40       0xc8 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
+                0x08006b40                USB_CoreInit
  .text.USB_EnableGlobalInt
-                0x08006a90       0x22 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
-                0x08006a90                USB_EnableGlobalInt
+                0x08006c08       0x22 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
+                0x08006c08                USB_EnableGlobalInt
  .text.USB_DisableGlobalInt
-                0x08006ab2       0x22 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
-                0x08006ab2                USB_DisableGlobalInt
+                0x08006c2a       0x22 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
+                0x08006c2a                USB_DisableGlobalInt
  .text.USB_SetCurrentMode
-                0x08006ad4       0x98 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
-                0x08006ad4                USB_SetCurrentMode
+                0x08006c4c       0x98 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
+                0x08006c4c                USB_SetCurrentMode
  .text.USB_FlushTxFifo
-                0x08006b6c       0x64 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
-                0x08006b6c                USB_FlushTxFifo
+                0x08006ce4       0x64 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
+                0x08006ce4                USB_FlushTxFifo
  .text.USB_FlushRxFifo
-                0x08006bd0       0x5c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
-                0x08006bd0                USB_FlushRxFifo
+                0x08006d48       0x5c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
+                0x08006d48                USB_FlushRxFifo
  .text.USB_WritePacket
-                0x08006c2c       0x7c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
-                0x08006c2c                USB_WritePacket
+                0x08006da4       0x7c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
+                0x08006da4                USB_WritePacket
  .text.USB_ReadPacket
-                0x08006ca8       0xb0 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
-                0x08006ca8                USB_ReadPacket
+                0x08006e20       0xb0 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
+                0x08006e20                USB_ReadPacket
  .text.USB_ReadInterrupts
-                0x08006d58       0x26 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
-                0x08006d58                USB_ReadInterrupts
+                0x08006ed0       0x26 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
+                0x08006ed0                USB_ReadInterrupts
  .text.USB_ReadChInterrupts
-                0x08006d7e       0x42 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
-                0x08006d7e                USB_ReadChInterrupts
+                0x08006ef6       0x42 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
+                0x08006ef6                USB_ReadChInterrupts
  .text.USB_GetMode
-                0x08006dc0       0x1c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
-                0x08006dc0                USB_GetMode
+                0x08006f38       0x1c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
+                0x08006f38                USB_GetMode
  .text.USB_CoreReset
-                0x08006ddc       0x70 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
+                0x08006f54       0x70 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
  .text.USB_HostInit
-                0x08006e4c      0x188 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
-                0x08006e4c                USB_HostInit
+                0x08006fc4      0x188 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
+                0x08006fc4                USB_HostInit
  .text.USB_InitFSLSPClkSel
-                0x08006fd4       0x7a ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
-                0x08006fd4                USB_InitFSLSPClkSel
+                0x0800714c       0x7a ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
+                0x0800714c                USB_InitFSLSPClkSel
  .text.USB_ResetPort
-                0x0800704e       0x54 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
-                0x0800704e                USB_ResetPort
+                0x080071c6       0x54 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
+                0x080071c6                USB_ResetPort
  .text.USB_DriveVbus
-                0x080070a2       0x72 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
-                0x080070a2                USB_DriveVbus
+                0x0800721a       0x72 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
+                0x0800721a                USB_DriveVbus
  .text.USB_GetHostSpeed
-                0x08007114       0x2e ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
-                0x08007114                USB_GetHostSpeed
+                0x0800728c       0x2e ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
+                0x0800728c                USB_GetHostSpeed
  .text.USB_GetCurrentFrame
-                0x08007142       0x22 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
-                0x08007142                USB_GetCurrentFrame
+                0x080072ba       0x22 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
+                0x080072ba                USB_GetCurrentFrame
  .text.USB_HC_Init
-                0x08007164      0x258 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
-                0x08007164                USB_HC_Init
+                0x080072dc      0x258 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
+                0x080072dc                USB_HC_Init
  .text.USB_HC_StartXfer
-                0x080073bc      0x4f4 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
-                0x080073bc                USB_HC_StartXfer
+                0x08007534      0x4f4 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
+                0x08007534                USB_HC_StartXfer
  .text.USB_HC_ReadInterrupt
-                0x080078b0       0x22 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
-                0x080078b0                USB_HC_ReadInterrupt
+                0x08007a28       0x22 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
+                0x08007a28                USB_HC_ReadInterrupt
  .text.USB_HC_Halt
-                0x080078d2      0x240 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
-                0x080078d2                USB_HC_Halt
- *fill*         0x08007b12        0x2 
+                0x08007a4a      0x240 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
+                0x08007a4a                USB_HC_Halt
+ *fill*         0x08007c8a        0x2 
  .text.USB_DoPing
-                0x08007b14       0x78 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
-                0x08007b14                USB_DoPing
+                0x08007c8c       0x78 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
+                0x08007c8c                USB_DoPing
  .text.USB_StopHost
-                0x08007b8c      0x124 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
-                0x08007b8c                USB_StopHost
+                0x08007d04      0x124 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
+                0x08007d04                USB_StopHost
  .text.USBH_HID_InterfaceInit
-                0x08007cb0      0x288 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
+                0x08007e28      0x288 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
  .text.USBH_HID_InterfaceDeInit
-                0x08007f38       0x8c ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
+                0x080080b0       0x8c ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
  .text.USBH_HID_ClassRequest
-                0x08007fc4       0xfc ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
+                0x0800813c       0xfc ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
  .text.USBH_HID_Process
-                0x080080c0      0x1a4 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
+                0x08008238      0x1a4 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
  .text.USBH_HID_SOFProcess
-                0x08008264       0x42 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
+                0x080083dc       0x42 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
  .text.USBH_HID_GetHIDReportDescriptor
-                0x080082a6       0x3e ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
-                0x080082a6                USBH_HID_GetHIDReportDescriptor
+                0x0800841e       0x3e ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
+                0x0800841e                USBH_HID_GetHIDReportDescriptor
  .text.USBH_HID_SetIdle
-                0x080082e4       0x50 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
-                0x080082e4                USBH_HID_SetIdle
+                0x0800845c       0x50 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
+                0x0800845c                USBH_HID_SetIdle
  .text.USBH_HID_GetReport
-                0x08008334       0x58 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
-                0x08008334                USBH_HID_GetReport
+                0x080084ac       0x58 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
+                0x080084ac                USBH_HID_GetReport
  .text.USBH_HID_SetProtocol
-                0x0800838c       0x4c ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
-                0x0800838c                USBH_HID_SetProtocol
+                0x08008504       0x4c ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
+                0x08008504                USBH_HID_SetProtocol
  .text.USBH_HID_ParseHIDDesc
-                0x080083d8       0xb6 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
+                0x08008550       0xb6 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
  .text.USBH_HID_GetDeviceType
-                0x0800848e       0x54 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
-                0x0800848e                USBH_HID_GetDeviceType
+                0x08008606       0x54 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
+                0x08008606                USBH_HID_GetDeviceType
  .text.USBH_HID_FifoInit
-                0x080084e2       0x38 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
-                0x080084e2                USBH_HID_FifoInit
+                0x0800865a       0x38 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
+                0x0800865a                USBH_HID_FifoInit
  .text.USBH_HID_FifoRead
-                0x0800851a       0x92 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
-                0x0800851a                USBH_HID_FifoRead
+                0x08008692       0x92 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
+                0x08008692                USBH_HID_FifoRead
  .text.USBH_HID_FifoWrite
-                0x080085ac       0xa8 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
-                0x080085ac                USBH_HID_FifoWrite
+                0x08008724       0xa8 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
+                0x08008724                USBH_HID_FifoWrite
  .text.USBH_HID_KeybdInit
-                0x08008654       0xa8 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
-                0x08008654                USBH_HID_KeybdInit
+                0x080087cc       0xa8 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
+                0x080087cc                USBH_HID_KeybdInit
  .text.USBH_HID_GetKeybdInfo
-                0x080086fc       0x28 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
-                0x080086fc                USBH_HID_GetKeybdInfo
+                0x08008874       0x28 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
+                0x08008874                USBH_HID_GetKeybdInfo
  .text.USBH_HID_KeybdDecode
-                0x08008724      0x128 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
+                0x0800889c      0x128 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
  .text.USBH_HID_GetASCIICode
-                0x0800884c       0x58 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
-                0x0800884c                USBH_HID_GetASCIICode
+                0x080089c4       0x58 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
+                0x080089c4                USBH_HID_GetASCIICode
  .text.USBH_HID_MouseInit
-                0x080088a4       0x94 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_mouse.o
-                0x080088a4                USBH_HID_MouseInit
+                0x08008a1c       0x94 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_mouse.o
+                0x08008a1c                USBH_HID_MouseInit
  .text.HID_ReadItem
-                0x08008938      0x134 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_parser.o
-                0x08008938                HID_ReadItem
+                0x08008ab0      0x134 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_parser.o
+                0x08008ab0                HID_ReadItem
  .text.USBH_Init
-                0x08008a6c       0x74 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
-                0x08008a6c                USBH_Init
+                0x08008be4       0x74 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
+                0x08008be4                USBH_Init
  .text.DeInitStateMachine
-                0x08008ae0       0xe2 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
+                0x08008c58       0xe2 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
  .text.USBH_RegisterClass
-                0x08008bc2       0x54 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
-                0x08008bc2                USBH_RegisterClass
+                0x08008d3a       0x54 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
+                0x08008d3a                USBH_RegisterClass
  .text.USBH_SelectInterface
-                0x08008c16       0x38 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
-                0x08008c16                USBH_SelectInterface
+                0x08008d8e       0x38 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
+                0x08008d8e                USBH_SelectInterface
  .text.USBH_FindInterface
-                0x08008c4e       0x8c ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
-                0x08008c4e                USBH_FindInterface
+                0x08008dc6       0x8c ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
+                0x08008dc6                USBH_FindInterface
  .text.USBH_Start
-                0x08008cda       0x20 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
-                0x08008cda                USBH_Start
- *fill*         0x08008cfa        0x2 
+                0x08008e52       0x20 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
+                0x08008e52                USBH_Start
+ *fill*         0x08008e72        0x2 
  .text.USBH_Process
-                0x08008cfc      0x3d4 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
-                0x08008cfc                USBH_Process
+                0x08008e74      0x3d4 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
+                0x08008e74                USBH_Process
  .text.USBH_HandleEnum
-                0x080090d0      0x3c0 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
+                0x08009248      0x3c0 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
  .text.USBH_LL_SetTimer
-                0x08009490       0x1e ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
-                0x08009490                USBH_LL_SetTimer
+                0x08009608       0x1e ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
+                0x08009608                USBH_LL_SetTimer
  .text.USBH_LL_IncTimer
-                0x080094ae       0x24 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
-                0x080094ae                USBH_LL_IncTimer
+                0x08009626       0x24 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
+                0x08009626                USBH_LL_IncTimer
  .text.USBH_HandleSof
-                0x080094d2       0x30 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
+                0x0800964a       0x30 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
  .text.USBH_LL_PortEnabled
-                0x08009502       0x1c ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
-                0x08009502                USBH_LL_PortEnabled
+                0x0800967a       0x1c ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
+                0x0800967a                USBH_LL_PortEnabled
  .text.USBH_LL_PortDisabled
-                0x0800951e       0x24 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
-                0x0800951e                USBH_LL_PortDisabled
+                0x08009696       0x24 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
+                0x08009696                USBH_LL_PortDisabled
  .text.USBH_LL_Connect
-                0x08009542       0x2e ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
-                0x08009542                USBH_LL_Connect
+                0x080096ba       0x2e ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
+                0x080096ba                USBH_LL_Connect
  .text.USBH_LL_Disconnect
-                0x08009570       0x48 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
-                0x08009570                USBH_LL_Disconnect
+                0x080096e8       0x48 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
+                0x080096e8                USBH_LL_Disconnect
  .text.USBH_Get_DevDesc
-                0x080095b8       0x58 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
-                0x080095b8                USBH_Get_DevDesc
+                0x08009730       0x58 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
+                0x08009730                USBH_Get_DevDesc
  .text.USBH_Get_CfgDesc
-                0x08009610       0x54 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
-                0x08009610                USBH_Get_CfgDesc
+                0x08009788       0x54 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
+                0x08009788                USBH_Get_CfgDesc
  .text.USBH_Get_StringDesc
-                0x08009664       0x68 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
-                0x08009664                USBH_Get_StringDesc
+                0x080097dc       0x68 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
+                0x080097dc                USBH_Get_StringDesc
  .text.USBH_GetDescriptor
-                0x080096cc       0x6a ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
-                0x080096cc                USBH_GetDescriptor
+                0x08009844       0x6a ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
+                0x08009844                USBH_GetDescriptor
  .text.USBH_SetAddress
-                0x08009736       0x48 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
-                0x08009736                USBH_SetAddress
+                0x080098ae       0x48 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
+                0x080098ae                USBH_SetAddress
  .text.USBH_SetCfg
-                0x0800977e       0x46 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
-                0x0800977e                USBH_SetCfg
+                0x080098f6       0x46 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
+                0x080098f6                USBH_SetCfg
  .text.USBH_SetFeature
-                0x080097c4       0x48 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
-                0x080097c4                USBH_SetFeature
+                0x0800993c       0x48 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
+                0x0800993c                USBH_SetFeature
  .text.USBH_ClrFeature
-                0x0800980c       0x48 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
-                0x0800980c                USBH_ClrFeature
+                0x08009984       0x48 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
+                0x08009984                USBH_ClrFeature
  .text.USBH_ParseDevDesc
-                0x08009854      0x160 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
+                0x080099cc      0x160 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
  .text.USBH_ParseCfgDesc
-                0x080099b4      0x1f8 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
+                0x08009b2c      0x1f8 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
  .text.USBH_ParseInterfaceDesc
-                0x08009bac       0x5e ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
+                0x08009d24       0x5e ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
  .text.USBH_ParseEPDesc
-                0x08009c0a      0x1d0 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
+                0x08009d82      0x1d0 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
  .text.USBH_ParseStringDesc
-                0x08009dda       0x66 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
+                0x08009f52       0x66 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
  .text.USBH_GetNextDesc
-                0x08009e40       0x34 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
-                0x08009e40                USBH_GetNextDesc
+                0x08009fb8       0x34 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
+                0x08009fb8                USBH_GetNextDesc
  .text.USBH_CtlReq
-                0x08009e74       0x7a ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
-                0x08009e74                USBH_CtlReq
- *fill*         0x08009eee        0x2 
+                0x08009fec       0x7a ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
+                0x08009fec                USBH_CtlReq
+ *fill*         0x0800a066        0x2 
  .text.USBH_HandleControl
-                0x08009ef0      0x2ec ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
+                0x0800a068      0x2ec ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
  .text.USBH_CtlSendSetup
-                0x0800a1dc       0x34 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ioreq.o
-                0x0800a1dc                USBH_CtlSendSetup
+                0x0800a354       0x34 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ioreq.o
+                0x0800a354                USBH_CtlSendSetup
  .text.USBH_CtlSendData
-                0x0800a210       0x4a ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ioreq.o
-                0x0800a210                USBH_CtlSendData
+                0x0800a388       0x4a ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ioreq.o
+                0x0800a388                USBH_CtlSendData
  .text.USBH_CtlReceiveData
-                0x0800a25a       0x3c ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ioreq.o
-                0x0800a25a                USBH_CtlReceiveData
+                0x0800a3d2       0x3c ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ioreq.o
+                0x0800a3d2                USBH_CtlReceiveData
  .text.USBH_InterruptReceiveData
-                0x0800a296       0x3e ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ioreq.o
-                0x0800a296                USBH_InterruptReceiveData
+                0x0800a40e       0x3e ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ioreq.o
+                0x0800a40e                USBH_InterruptReceiveData
  .text.USBH_OpenPipe
-                0x0800a2d4       0x3e ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_pipes.o
-                0x0800a2d4                USBH_OpenPipe
+                0x0800a44c       0x3e ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_pipes.o
+                0x0800a44c                USBH_OpenPipe
  .text.USBH_ClosePipe
-                0x0800a312       0x20 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_pipes.o
-                0x0800a312                USBH_ClosePipe
+                0x0800a48a       0x20 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_pipes.o
+                0x0800a48a                USBH_ClosePipe
  .text.USBH_AllocPipe
-                0x0800a332       0x42 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_pipes.o
-                0x0800a332                USBH_AllocPipe
+                0x0800a4aa       0x42 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_pipes.o
+                0x0800a4aa                USBH_AllocPipe
  .text.USBH_FreePipe
-                0x0800a374       0x3c ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_pipes.o
-                0x0800a374                USBH_FreePipe
+                0x0800a4ec       0x3c ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_pipes.o
+                0x0800a4ec                USBH_FreePipe
  .text.USBH_GetFreePipe
-                0x0800a3b0       0x48 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_pipes.o
+                0x0800a528       0x48 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_pipes.o
  .text.MX_USB_HOST_Init
-                0x0800a3f8       0x4c ./USB_HOST/App/usb_host.o
-                0x0800a3f8                MX_USB_HOST_Init
+                0x0800a570       0x4c ./USB_HOST/App/usb_host.o
+                0x0800a570                MX_USB_HOST_Init
  .text.MX_USB_HOST_Process
-                0x0800a444       0x14 ./USB_HOST/App/usb_host.o
-                0x0800a444                MX_USB_HOST_Process
+                0x0800a5bc       0x14 ./USB_HOST/App/usb_host.o
+                0x0800a5bc                MX_USB_HOST_Process
  .text.USBH_UserProcess
-                0x0800a458       0x5c ./USB_HOST/App/usb_host.o
+                0x0800a5d0       0x5c ./USB_HOST/App/usb_host.o
  .text.HAL_HCD_MspInit
-                0x0800a4b4       0xc4 ./USB_HOST/Target/usbh_conf.o
-                0x0800a4b4                HAL_HCD_MspInit
+                0x0800a62c       0xc4 ./USB_HOST/Target/usbh_conf.o
+                0x0800a62c                HAL_HCD_MspInit
  .text.HAL_HCD_SOF_Callback
-                0x0800a578       0x1c ./USB_HOST/Target/usbh_conf.o
-                0x0800a578                HAL_HCD_SOF_Callback
+                0x0800a6f0       0x1c ./USB_HOST/Target/usbh_conf.o
+                0x0800a6f0                HAL_HCD_SOF_Callback
  .text.HAL_HCD_Connect_Callback
-                0x0800a594       0x1c ./USB_HOST/Target/usbh_conf.o
-                0x0800a594                HAL_HCD_Connect_Callback
+                0x0800a70c       0x1c ./USB_HOST/Target/usbh_conf.o
+                0x0800a70c                HAL_HCD_Connect_Callback
  .text.HAL_HCD_Disconnect_Callback
-                0x0800a5b0       0x1c ./USB_HOST/Target/usbh_conf.o
-                0x0800a5b0                HAL_HCD_Disconnect_Callback
+                0x0800a728       0x1c ./USB_HOST/Target/usbh_conf.o
+                0x0800a728                HAL_HCD_Disconnect_Callback
  .text.HAL_HCD_HC_NotifyURBChange_Callback
-                0x0800a5cc       0x1c ./USB_HOST/Target/usbh_conf.o
-                0x0800a5cc                HAL_HCD_HC_NotifyURBChange_Callback
+                0x0800a744       0x1c ./USB_HOST/Target/usbh_conf.o
+                0x0800a744                HAL_HCD_HC_NotifyURBChange_Callback
  .text.HAL_HCD_PortEnabled_Callback
-                0x0800a5e8       0x1c ./USB_HOST/Target/usbh_conf.o
-                0x0800a5e8                HAL_HCD_PortEnabled_Callback
+                0x0800a760       0x1c ./USB_HOST/Target/usbh_conf.o
+                0x0800a760                HAL_HCD_PortEnabled_Callback
  .text.HAL_HCD_PortDisabled_Callback
-                0x0800a604       0x1c ./USB_HOST/Target/usbh_conf.o
-                0x0800a604                HAL_HCD_PortDisabled_Callback
+                0x0800a77c       0x1c ./USB_HOST/Target/usbh_conf.o
+                0x0800a77c                HAL_HCD_PortDisabled_Callback
  .text.USBH_LL_Init
-                0x0800a620       0x78 ./USB_HOST/Target/usbh_conf.o
-                0x0800a620                USBH_LL_Init
+                0x0800a798       0x78 ./USB_HOST/Target/usbh_conf.o
+                0x0800a798                USBH_LL_Init
  .text.USBH_LL_Start
-                0x0800a698       0x36 ./USB_HOST/Target/usbh_conf.o
-                0x0800a698                USBH_LL_Start
+                0x0800a810       0x36 ./USB_HOST/Target/usbh_conf.o
+                0x0800a810                USBH_LL_Start
  .text.USBH_LL_Stop
-                0x0800a6ce       0x36 ./USB_HOST/Target/usbh_conf.o
-                0x0800a6ce                USBH_LL_Stop
+                0x0800a846       0x36 ./USB_HOST/Target/usbh_conf.o
+                0x0800a846                USBH_LL_Stop
  .text.USBH_LL_GetSpeed
-                0x0800a704       0x4e ./USB_HOST/Target/usbh_conf.o
-                0x0800a704                USBH_LL_GetSpeed
+                0x0800a87c       0x4e ./USB_HOST/Target/usbh_conf.o
+                0x0800a87c                USBH_LL_GetSpeed
  .text.USBH_LL_ResetPort
-                0x0800a752       0x36 ./USB_HOST/Target/usbh_conf.o
-                0x0800a752                USBH_LL_ResetPort
+                0x0800a8ca       0x36 ./USB_HOST/Target/usbh_conf.o
+                0x0800a8ca                USBH_LL_ResetPort
  .text.USBH_LL_GetLastXferSize
-                0x0800a788       0x26 ./USB_HOST/Target/usbh_conf.o
-                0x0800a788                USBH_LL_GetLastXferSize
+                0x0800a900       0x26 ./USB_HOST/Target/usbh_conf.o
+                0x0800a900                USBH_LL_GetLastXferSize
  .text.USBH_LL_OpenPipe
-                0x0800a7ae       0x5e ./USB_HOST/Target/usbh_conf.o
-                0x0800a7ae                USBH_LL_OpenPipe
+                0x0800a926       0x5e ./USB_HOST/Target/usbh_conf.o
+                0x0800a926                USBH_LL_OpenPipe
  .text.USBH_LL_ClosePipe
-                0x0800a80c       0x1a ./USB_HOST/Target/usbh_conf.o
-                0x0800a80c                USBH_LL_ClosePipe
+                0x0800a984       0x1a ./USB_HOST/Target/usbh_conf.o
+                0x0800a984                USBH_LL_ClosePipe
  .text.USBH_LL_SubmitURB
-                0x0800a826       0x62 ./USB_HOST/Target/usbh_conf.o
-                0x0800a826                USBH_LL_SubmitURB
+                0x0800a99e       0x62 ./USB_HOST/Target/usbh_conf.o
+                0x0800a99e                USBH_LL_SubmitURB
  .text.USBH_LL_GetURBState
-                0x0800a888       0x26 ./USB_HOST/Target/usbh_conf.o
-                0x0800a888                USBH_LL_GetURBState
+                0x0800aa00       0x26 ./USB_HOST/Target/usbh_conf.o
+                0x0800aa00                USBH_LL_GetURBState
  .text.USBH_LL_DriverVBUS
-                0x0800a8ae       0x2e ./USB_HOST/Target/usbh_conf.o
-                0x0800a8ae                USBH_LL_DriverVBUS
+                0x0800aa26       0x2e ./USB_HOST/Target/usbh_conf.o
+                0x0800aa26                USBH_LL_DriverVBUS
  .text.USBH_LL_SetToggle
-                0x0800a8dc       0x66 ./USB_HOST/Target/usbh_conf.o
-                0x0800a8dc                USBH_LL_SetToggle
+                0x0800aa54       0x66 ./USB_HOST/Target/usbh_conf.o
+                0x0800aa54                USBH_LL_SetToggle
  .text.USBH_Delay
-                0x0800a942       0x16 ./USB_HOST/Target/usbh_conf.o
-                0x0800a942                USBH_Delay
+                0x0800aaba       0x16 ./USB_HOST/Target/usbh_conf.o
+                0x0800aaba                USBH_Delay
  .text.USBH_Get_USB_Status
-                0x0800a958       0x58 ./USB_HOST/Target/usbh_conf.o
-                0x0800a958                USBH_Get_USB_Status
+                0x0800aad0       0x58 ./USB_HOST/Target/usbh_conf.o
+                0x0800aad0                USBH_Get_USB_Status
  .text.MX_DriverVbusFS
-                0x0800a9b0       0x38 ./USB_HOST/Target/usbh_platform.o
-                0x0800a9b0                MX_DriverVbusFS
- .text.malloc   0x0800a9e8       0x10 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-malloc.o)
-                0x0800a9e8                malloc
- .text.free     0x0800a9f8       0x10 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-malloc.o)
-                0x0800a9f8                free
+                0x0800ab28       0x38 ./USB_HOST/Target/usbh_platform.o
+                0x0800ab28                MX_DriverVbusFS
+ .text.malloc   0x0800ab60       0x10 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-malloc.o)
+                0x0800ab60                malloc
+ .text.free     0x0800ab70       0x10 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-malloc.o)
+                0x0800ab70                free
  .text.sbrk_aligned
-                0x0800aa08       0x44 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mallocr.o)
+                0x0800ab80       0x44 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mallocr.o)
  .text._malloc_r
-                0x0800aa4c      0x100 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mallocr.o)
-                0x0800aa4c                _malloc_r
+                0x0800abc4      0x100 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mallocr.o)
+                0x0800abc4                _malloc_r
  .text.__malloc_lock
-                0x0800ab4c        0xc C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mlock.o)
-                0x0800ab4c                __malloc_lock
+                0x0800acc4        0xc C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mlock.o)
+                0x0800acc4                __malloc_lock
  .text.__malloc_unlock
-                0x0800ab58        0xc C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mlock.o)
-                0x0800ab58                __malloc_unlock
- .text.sprintf  0x0800ab64       0x44 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-sprintf.o)
-                0x0800ab64                siprintf
-                0x0800ab64                sprintf
- .text.memset   0x0800aba8       0x10 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memset.o)
-                0x0800aba8                memset
- .text._sbrk_r  0x0800abb8       0x20 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-sbrkr.o)
-                0x0800abb8                _sbrk_r
- .text.__errno  0x0800abd8        0xc C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-errno.o)
-                0x0800abd8                __errno
+                0x0800acd0        0xc C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mlock.o)
+                0x0800acd0                __malloc_unlock
+ .text.sprintf  0x0800acdc       0x44 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-sprintf.o)
+                0x0800acdc                siprintf
+                0x0800acdc                sprintf
+ .text.memset   0x0800ad20       0x10 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memset.o)
+                0x0800ad20                memset
+ .text._sbrk_r  0x0800ad30       0x20 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-sbrkr.o)
+                0x0800ad30                _sbrk_r
+ .text.__errno  0x0800ad50        0xc C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-errno.o)
+                0x0800ad50                __errno
  .text.__libc_init_array
-                0x0800abe4       0x48 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-init.o)
-                0x0800abe4                __libc_init_array
+                0x0800ad5c       0x48 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-init.o)
+                0x0800ad5c                __libc_init_array
  .text.__retarget_lock_acquire_recursive
-                0x0800ac2c        0x2 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lock.o)
-                0x0800ac2c                __retarget_lock_acquire_recursive
+                0x0800ada4        0x2 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lock.o)
+                0x0800ada4                __retarget_lock_acquire_recursive
  .text.__retarget_lock_release_recursive
-                0x0800ac2e        0x2 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lock.o)
-                0x0800ac2e                __retarget_lock_release_recursive
- .text._free_r  0x0800ac30       0x94 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-freer.o)
-                0x0800ac30                _free_r
+                0x0800ada6        0x2 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lock.o)
+                0x0800ada6                __retarget_lock_release_recursive
+ .text._free_r  0x0800ada8       0x94 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-freer.o)
+                0x0800ada8                _free_r
  .text.__ssputs_r
-                0x0800acc4       0xc0 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-nano-svfprintf.o)
-                0x0800acc4                __ssputs_r
+                0x0800ae3c       0xc0 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-nano-svfprintf.o)
+                0x0800ae3c                __ssputs_r
  .text._svfprintf_r
-                0x0800ad84      0x1f0 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-nano-svfprintf.o)
-                0x0800ad84                _svfiprintf_r
-                0x0800ad84                _svfprintf_r
+                0x0800aefc      0x1f0 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-nano-svfprintf.o)
+                0x0800aefc                _svfiprintf_r
+                0x0800aefc                _svfprintf_r
  .text._printf_common
-                0x0800af74       0xda C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-nano-vfprintf_i.o)
-                0x0800af74                _printf_common
- *fill*         0x0800b04e        0x2 
+                0x0800b0ec       0xda C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-nano-vfprintf_i.o)
+                0x0800b0ec                _printf_common
+ *fill*         0x0800b1c6        0x2 
  .text._printf_i
-                0x0800b050      0x24c C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-nano-vfprintf_i.o)
-                0x0800b050                _printf_i
- .text.memmove  0x0800b29c       0x32 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memmove.o)
-                0x0800b29c                memmove
- .text.memcpy   0x0800b2ce       0x1c C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memcpy-stub.o)
-                0x0800b2ce                memcpy
+                0x0800b1c8      0x24c C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-nano-vfprintf_i.o)
+                0x0800b1c8                _printf_i
+ .text.memmove  0x0800b414       0x32 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memmove.o)
+                0x0800b414                memmove
+ .text.memcpy   0x0800b446       0x1c C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memcpy-stub.o)
+                0x0800b446                memcpy
  .text._realloc_r
-                0x0800b2ea       0x5c C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-reallocr.o)
-                0x0800b2ea                _realloc_r
+                0x0800b462       0x5c C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-reallocr.o)
+                0x0800b462                _realloc_r
  .text._malloc_usable_size_r
-                0x0800b346       0x10 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-msizer.o)
-                0x0800b346                _malloc_usable_size_r
- *fill*         0x0800b356        0x2 
- .text.powf     0x0800b358       0xbc C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_pow.o)
-                0x0800b358                powf
- .text.sinf     0x0800b414       0x74 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_sin.o)
-                0x0800b414                sinf
- .text.finitef  0x0800b488       0x14 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_finite.o)
-                0x0800b488                finitef
+                0x0800b4be       0x10 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-msizer.o)
+                0x0800b4be                _malloc_usable_size_r
+ *fill*         0x0800b4ce        0x2 
+ .text.powf     0x0800b4d0       0xbc C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_pow.o)
+                0x0800b4d0                powf
+ .text.sinf     0x0800b58c       0x74 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_sin.o)
+                0x0800b58c                sinf
+ .text.finitef  0x0800b600       0x14 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_finite.o)
+                0x0800b600                finitef
  .text.__kernel_cosf
-                0x0800b49c      0x104 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_cos.o)
-                0x0800b49c                __kernel_cosf
+                0x0800b614      0x104 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_cos.o)
+                0x0800b614                __kernel_cosf
  .text.__kernel_sinf
-                0x0800b5a0       0x90 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_sin.o)
-                0x0800b5a0                __kernel_sinf
+                0x0800b718       0x90 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_sin.o)
+                0x0800b718                __kernel_sinf
  .text.__ieee754_powf
-                0x0800b630      0x6b8 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_pow.o)
-                0x0800b630                __ieee754_powf
+                0x0800b7a8      0x6b8 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_pow.o)
+                0x0800b7a8                __ieee754_powf
  .text.__ieee754_rem_pio2f
-                0x0800bce8      0x26c C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_rem_pio2.o)
-                0x0800bce8                __ieee754_rem_pio2f
- .text.fabsf    0x0800bf54       0x10 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_fabs.o)
-                0x0800bf54                fabsf
- .text.scalbnf  0x0800bf64       0xdc C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_scalbn.o)
-                0x0800bf64                scalbnf
+                0x0800be60      0x26c C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_rem_pio2.o)
+                0x0800be60                __ieee754_rem_pio2f
+ .text.fabsf    0x0800c0cc       0x10 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_fabs.o)
+                0x0800c0cc                fabsf
+ .text.scalbnf  0x0800c0dc       0xdc C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_scalbn.o)
+                0x0800c0dc                scalbnf
  .text.with_errnof
-                0x0800c040       0x1c C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-math_errf.o)
- .text.xflowf   0x0800c05c       0x20 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-math_errf.o)
+                0x0800c1b8       0x1c C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-math_errf.o)
+ .text.xflowf   0x0800c1d4       0x20 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-math_errf.o)
  .text.__math_uflowf
-                0x0800c07c        0xc C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-math_errf.o)
-                0x0800c07c                __math_uflowf
+                0x0800c1f4        0xc C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-math_errf.o)
+                0x0800c1f4                __math_uflowf
  .text.__math_oflowf
-                0x0800c088        0xc C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-math_errf.o)
-                0x0800c088                __math_oflowf
+                0x0800c200        0xc C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-math_errf.o)
+                0x0800c200                __math_oflowf
  .text.__ieee754_sqrtf
-                0x0800c094        0x8 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_sqrt.o)
-                0x0800c094                __ieee754_sqrtf
+                0x0800c20c        0x8 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_sqrt.o)
+                0x0800c20c                __ieee754_sqrtf
  .text.__kernel_rem_pio2f
-                0x0800c09c      0x68c C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
-                0x0800c09c                __kernel_rem_pio2f
- .text.floorf   0x0800c728       0x94 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_floor.o)
-                0x0800c728                floorf
+                0x0800c214      0x68c C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
+                0x0800c214                __kernel_rem_pio2f
+ .text.floorf   0x0800c8a0       0x94 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_floor.o)
+                0x0800c8a0                floorf
  *(.glue_7)
- .glue_7        0x0800c7bc        0x0 linker stubs
+ .glue_7        0x0800c934        0x0 linker stubs
  *(.glue_7t)
- .glue_7t       0x0800c7bc        0x0 linker stubs
+ .glue_7t       0x0800c934        0x0 linker stubs
  *(.eh_frame)
- .eh_frame      0x0800c7bc        0x0 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .eh_frame      0x0800c934        0x0 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
  *(.init)
- .init          0x0800c7bc        0x4 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crti.o
-                0x0800c7bc                _init
- .init          0x0800c7c0        0x8 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtn.o
+ .init          0x0800c934        0x4 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x0800c934                _init
+ .init          0x0800c938        0x8 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtn.o
  *(.fini)
- .fini          0x0800c7c8        0x4 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crti.o
-                0x0800c7c8                _fini
- .fini          0x0800c7cc        0x8 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtn.o
-                0x0800c7d4                        . = ALIGN (0x4)
-                0x0800c7d4                        _etext = .
+ .fini          0x0800c940        0x4 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x0800c940                _fini
+ .fini          0x0800c944        0x8 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtn.o
+                0x0800c94c                        . = ALIGN (0x4)
+                0x0800c94c                        _etext = .
 
-.vfp11_veneer   0x0800c7d4        0x0
- .vfp11_veneer  0x0800c7d4        0x0 linker stubs
+.vfp11_veneer   0x0800c94c        0x0
+ .vfp11_veneer  0x0800c94c        0x0 linker stubs
 
-.v4_bx          0x0800c7d4        0x0
- .v4_bx         0x0800c7d4        0x0 linker stubs
+.v4_bx          0x0800c94c        0x0
+ .v4_bx         0x0800c94c        0x0 linker stubs
 
-.iplt           0x0800c7d4        0x0
- .iplt          0x0800c7d4        0x0 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+.iplt           0x0800c94c        0x0
+ .iplt          0x0800c94c        0x0 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.rodata         0x0800c7d4      0x78c
-                0x0800c7d4                        . = ALIGN (0x4)
+.rodata         0x0800c94c      0x7bc
+                0x0800c94c                        . = ALIGN (0x4)
  *(.rodata)
- .rodata        0x0800c7d4       0x52 ./Core/Src/main.o
- *fill*         0x0800c826        0x2 
- .rodata        0x0800c828        0x4 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
+ .rodata        0x0800c94c       0x52 ./Core/Src/main.o
+ *fill*         0x0800c99e        0x2 
+ .rodata        0x0800c9a0        0x4 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
  *(.rodata*)
+ .rodata.g_major_scale
+                0x0800c9a4       0x20 ./Core/Src/main.o
+                0x0800c9a4                g_major_scale
+ .rodata.scale_pattern
+                0x0800c9c4        0xf ./Core/Src/main.o
+                0x0800c9c4                scale_pattern
+ *fill*         0x0800c9d3        0x1 
  .rodata.AHBPrescTable
-                0x0800c82c       0x10 ./Core/Src/system_stm32f4xx.o
-                0x0800c82c                AHBPrescTable
+                0x0800c9d4       0x10 ./Core/Src/system_stm32f4xx.o
+                0x0800c9d4                AHBPrescTable
  .rodata.APBPrescTable
-                0x0800c83c        0x8 ./Core/Src/system_stm32f4xx.o
-                0x0800c83c                APBPrescTable
+                0x0800c9e4        0x8 ./Core/Src/system_stm32f4xx.o
+                0x0800c9e4                APBPrescTable
  .rodata.flagBitshiftOffset.0
-                0x0800c844        0x8 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.o
+                0x0800c9ec        0x8 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.o
  .rodata.imp_0_lctrl
-                0x0800c84c       0x20 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
+                0x0800c9f4       0x20 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
  .rodata.imp_0_lshift
-                0x0800c86c       0x20 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
+                0x0800ca14       0x20 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
  .rodata.imp_0_lalt
-                0x0800c88c       0x20 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
+                0x0800ca34       0x20 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
  .rodata.imp_0_lgui
-                0x0800c8ac       0x20 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
+                0x0800ca54       0x20 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
  .rodata.imp_0_rctrl
-                0x0800c8cc       0x20 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
+                0x0800ca74       0x20 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
  .rodata.imp_0_rshift
-                0x0800c8ec       0x20 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
+                0x0800ca94       0x20 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
  .rodata.imp_0_ralt
-                0x0800c90c       0x20 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
+                0x0800cab4       0x20 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
  .rodata.imp_0_rgui
-                0x0800c92c       0x20 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
+                0x0800cad4       0x20 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
  .rodata.imp_0_key_array
-                0x0800c94c       0x20 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
+                0x0800caf4       0x20 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
  .rodata.HID_KEYBRD_Key
-                0x0800c96c       0x84 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
+                0x0800cb14       0x84 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
  .rodata.HID_KEYBRD_ShiftKey
-                0x0800c9f0       0x84 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
+                0x0800cb98       0x84 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
  .rodata.HID_KEYBRD_Codes
-                0x0800ca74       0xe8 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
+                0x0800cc1c       0xe8 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
  .rodata._svfprintf_r.str1.1
-                0x0800cb5c       0x33 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-nano-svfprintf.o)
+                0x0800cd04       0x33 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-nano-svfprintf.o)
                                  0x11 (size before relaxing)
  .rodata._printf_i.str1.1
-                0x0800cb8f       0x22 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-nano-vfprintf_i.o)
- *fill*         0x0800cb8f        0x1 
+                0x0800cd37       0x22 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-nano-vfprintf_i.o)
+ *fill*         0x0800cd37        0x1 
  .rodata.npio2_hw
-                0x0800cb90       0x80 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_rem_pio2.o)
+                0x0800cd38       0x80 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_rem_pio2.o)
  .rodata.two_over_pi
-                0x0800cc10      0x318 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_rem_pio2.o)
- .rodata.PIo2   0x0800cf28       0x2c C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
+                0x0800cdb8      0x318 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_rem_pio2.o)
+ .rodata.PIo2   0x0800d0d0       0x2c C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
  .rodata.init_jk
-                0x0800cf54        0xc C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
-                0x0800cf60                        . = ALIGN (0x4)
+                0x0800d0fc        0xc C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
+                0x0800d108                        . = ALIGN (0x4)
 
-.ARM.extab      0x0800cf60        0x0
-                0x0800cf60                        . = ALIGN (0x4)
+.ARM.extab      0x0800d108        0x0
+                0x0800d108                        . = ALIGN (0x4)
  *(.ARM.extab* .gnu.linkonce.armextab.*)
-                0x0800cf60                        . = ALIGN (0x4)
+                0x0800d108                        . = ALIGN (0x4)
 
-.ARM            0x0800cf60        0x8
-                0x0800cf60                        . = ALIGN (0x4)
-                0x0800cf60                        __exidx_start = .
+.ARM            0x0800d108        0x8
+                0x0800d108                        . = ALIGN (0x4)
+                0x0800d108                        __exidx_start = .
  *(.ARM.exidx*)
- .ARM.exidx     0x0800cf60        0x8 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memchr.o)
- .ARM.exidx     0x0800cf68        0x0 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+ .ARM.exidx     0x0800d108        0x8 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memchr.o)
+ .ARM.exidx     0x0800d110        0x0 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
                                   0x8 (size before relaxing)
-                0x0800cf68                        __exidx_end = .
-                0x0800cf68                        . = ALIGN (0x4)
+                0x0800d110                        __exidx_end = .
+                0x0800d110                        . = ALIGN (0x4)
 
-.preinit_array  0x0800cf68        0x0
-                0x0800cf68                        . = ALIGN (0x4)
-                0x0800cf68                        PROVIDE (__preinit_array_start = .)
+.preinit_array  0x0800d110        0x0
+                0x0800d110                        . = ALIGN (0x4)
+                0x0800d110                        PROVIDE (__preinit_array_start = .)
  *(.preinit_array*)
-                0x0800cf68                        PROVIDE (__preinit_array_end = .)
-                0x0800cf68                        . = ALIGN (0x4)
+                0x0800d110                        PROVIDE (__preinit_array_end = .)
+                0x0800d110                        . = ALIGN (0x4)
 
-.init_array     0x0800cf68        0x4
-                0x0800cf68                        . = ALIGN (0x4)
-                0x0800cf68                        PROVIDE (__init_array_start = .)
+.init_array     0x0800d110        0x4
+                0x0800d110                        . = ALIGN (0x4)
+                0x0800d110                        PROVIDE (__init_array_start = .)
  *(SORT_BY_NAME(.init_array.*))
  *(.init_array*)
- .init_array    0x0800cf68        0x4 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
-                0x0800cf6c                        PROVIDE (__init_array_end = .)
-                0x0800cf6c                        . = ALIGN (0x4)
+ .init_array    0x0800d110        0x4 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+                0x0800d114                        PROVIDE (__init_array_end = .)
+                0x0800d114                        . = ALIGN (0x4)
 
-.fini_array     0x0800cf6c        0x4
-                0x0800cf6c                        . = ALIGN (0x4)
+.fini_array     0x0800d114        0x4
+                0x0800d114                        . = ALIGN (0x4)
                 [!provide]                        PROVIDE (__fini_array_start = .)
  *(SORT_BY_NAME(.fini_array.*))
  *(.fini_array*)
- .fini_array    0x0800cf6c        0x4 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .fini_array    0x0800d114        0x4 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
                 [!provide]                        PROVIDE (__fini_array_end = .)
-                0x0800cf70                        . = ALIGN (0x4)
-                0x0800cf70                        _sidata = LOADADDR (.data)
+                0x0800d118                        . = ALIGN (0x4)
+                0x0800d118                        _sidata = LOADADDR (.data)
 
-.rel.dyn        0x0800cf70        0x0
- .rel.iplt      0x0800cf70        0x0 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+.rel.dyn        0x0800d118        0x0
+ .rel.iplt      0x0800d118        0x0 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.data           0x20000000       0x84 load address 0x0800cf70
+.data           0x20000000       0x84 load address 0x0800d118
                 0x20000000                        . = ALIGN (0x4)
                 0x20000000                        _sdata = .
  *(.data)
@@ -6249,12 +6254,12 @@ LOAD C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.exte
  *(.RamFunc*)
                 0x20000084                        . = ALIGN (0x4)
                 0x20000084                        _edata = .
-                0x0800cff4                        _siccmram = LOADADDR (.ccmram)
+                0x0800d19c                        _siccmram = LOADADDR (.ccmram)
 
-.igot.plt       0x20000084        0x0 load address 0x0800cff4
+.igot.plt       0x20000084        0x0 load address 0x0800d19c
  .igot.plt      0x20000084        0x0 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.ccmram         0x10000000        0x0 load address 0x0800cff4
+.ccmram         0x10000000        0x0 load address 0x0800d19c
                 0x10000000                        . = ALIGN (0x4)
                 0x10000000                        _sccmram = .
  *(.ccmram)
@@ -6263,104 +6268,120 @@ LOAD C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.exte
                 0x10000000                        _eccmram = .
                 0x10000000                        . = ALIGN (0x4)
 
-.bss            0x20000084     0x1f70
+.bss            0x20000084     0x1f64
                 0x20000084                        _sbss = .
                 0x20000084                        __bss_start__ = _sbss
  *(.bss)
  .bss           0x20000084       0x1c C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
  *(.bss*)
- .bss.hi2c1     0x200000a0       0x54 ./Core/Src/main.o
-                0x200000a0                hi2c1
- .bss.hi2s3     0x200000f4       0x48 ./Core/Src/main.o
-                0x200000f4                hi2s3
+ .bss.space_pressed
+                0x200000a0        0x1 ./Core/Src/main.o
+                0x200000a0                space_pressed
+ .bss.sequence_active
+                0x200000a1        0x1 ./Core/Src/main.o
+                0x200000a1                sequence_active
+ .bss.prev_space_pressed
+                0x200000a2        0x1 ./Core/Src/main.o
+                0x200000a2                prev_space_pressed
+ *fill*         0x200000a3        0x1 
+ .bss.last_note_tick
+                0x200000a4        0x4 ./Core/Src/main.o
+                0x200000a4                last_note_tick
+ .bss.scale_index
+                0x200000a8        0x1 ./Core/Src/main.o
+                0x200000a8                scale_index
+ *fill*         0x200000a9        0x3 
+ .bss.hi2c1     0x200000ac       0x54 ./Core/Src/main.o
+                0x200000ac                hi2c1
+ .bss.hi2s3     0x20000100       0x48 ./Core/Src/main.o
+                0x20000100                hi2s3
  .bss.hdma_spi3_tx
-                0x2000013c       0x60 ./Core/Src/main.o
-                0x2000013c                hdma_spi3_tx
- .bss.huart2    0x2000019c       0x48 ./Core/Src/main.o
-                0x2000019c                huart2
+                0x20000148       0x60 ./Core/Src/main.o
+                0x20000148                hdma_spi3_tx
+ .bss.huart2    0x200001a8       0x48 ./Core/Src/main.o
+                0x200001a8                huart2
  .bss.last_key_pressed
-                0x200001e4        0x1 ./Core/Src/main.o
-                0x200001e4                last_key_pressed
- *fill*         0x200001e5        0x1 
+                0x200001f0        0x1 ./Core/Src/main.o
+                0x200001f0                last_key_pressed
+ *fill*         0x200001f1        0x1 
  .bss.key_count
-                0x200001e6        0x2 ./Core/Src/main.o
-                0x200001e6                key_count
- .bss.shift1    0x200001e8        0x1 ./Core/Src/main.o
-                0x200001e8                shift1
- *fill*         0x200001e9        0x3 
- .bss.voices    0x200001ec       0x60 ./Core/Src/main.o
-                0x200001ec                voices
+                0x200001f2        0x2 ./Core/Src/main.o
+                0x200001f2                key_count
+ .bss.shift1    0x200001f4        0x1 ./Core/Src/main.o
+                0x200001f4                shift1
+ *fill*         0x200001f5        0x3 
+ .bss.voices    0x200001f8       0x48 ./Core/Src/main.o
+                0x200001f8                voices
  .bss.audioBuffer
-                0x2000024c      0x400 ./Core/Src/main.o
-                0x2000024c                audioBuffer
- .bss.sine_lut  0x2000064c     0x1000 ./Core/Src/main.o
-                0x2000064c                sine_lut
- .bss.buffer    0x2000164c       0x64 ./Core/Src/main.o
-                0x2000164c                buffer
+                0x20000240      0x400 ./Core/Src/main.o
+                0x20000240                audioBuffer
+ .bss.sine_lut  0x20000640     0x1000 ./Core/Src/main.o
+                0x20000640                sine_lut
+ .bss.buffer    0x20001640       0x64 ./Core/Src/main.o
+                0x20001640                buffer
  .bss.__sbrk_heap_end
-                0x200016b0        0x4 ./Core/Src/sysmem.o
- .bss.uwTick    0x200016b4        0x4 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.o
-                0x200016b4                uwTick
+                0x200016a4        0x4 ./Core/Src/sysmem.o
+ .bss.uwTick    0x200016a8        0x4 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.o
+                0x200016a8                uwTick
  .bss.keybd_info
-                0x200016b8        0xf ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
-                0x200016b8                keybd_info
- *fill*         0x200016c7        0x1 
+                0x200016ac        0xf ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
+                0x200016ac                keybd_info
+ *fill*         0x200016bb        0x1 
  .bss.keybd_rx_report_buf
-                0x200016c8        0x8 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
-                0x200016c8                keybd_rx_report_buf
+                0x200016bc        0x8 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
+                0x200016bc                keybd_rx_report_buf
  .bss.keybd_report_data
-                0x200016d0        0x8 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
-                0x200016d0                keybd_report_data
+                0x200016c4        0x8 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
+                0x200016c4                keybd_report_data
  .bss.mouse_info
-                0x200016d8        0x5 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_mouse.o
-                0x200016d8                mouse_info
- *fill*         0x200016dd        0x3 
+                0x200016cc        0x5 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_mouse.o
+                0x200016cc                mouse_info
+ *fill*         0x200016d1        0x3 
  .bss.mouse_report_data
-                0x200016e0        0x8 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_mouse.o
-                0x200016e0                mouse_report_data
+                0x200016d4        0x8 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_mouse.o
+                0x200016d4                mouse_report_data
  .bss.mouse_rx_report_buf
-                0x200016e8        0x8 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_mouse.o
-                0x200016e8                mouse_rx_report_buf
+                0x200016dc        0x8 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_mouse.o
+                0x200016dc                mouse_rx_report_buf
  .bss.hUsbHostFS
-                0x200016f0      0x3d8 ./USB_HOST/App/usb_host.o
-                0x200016f0                hUsbHostFS
+                0x200016e4      0x3d8 ./USB_HOST/App/usb_host.o
+                0x200016e4                hUsbHostFS
  .bss.Appli_state
-                0x20001ac8        0x1 ./USB_HOST/App/usb_host.o
-                0x20001ac8                Appli_state
- *fill*         0x20001ac9        0x3 
+                0x20001abc        0x1 ./USB_HOST/App/usb_host.o
+                0x20001abc                Appli_state
+ *fill*         0x20001abd        0x3 
  .bss.hhcd_USB_OTG_FS
-                0x20001acc      0x3e0 ./USB_HOST/Target/usbh_conf.o
-                0x20001acc                hhcd_USB_OTG_FS
+                0x20001ac0      0x3e0 ./USB_HOST/Target/usbh_conf.o
+                0x20001ac0                hhcd_USB_OTG_FS
  .bss.__malloc_sbrk_start
-                0x20001eac        0x4 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mallocr.o)
-                0x20001eac                __malloc_sbrk_start
+                0x20001ea0        0x4 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mallocr.o)
+                0x20001ea0                __malloc_sbrk_start
  .bss.__malloc_free_list
-                0x20001eb0        0x4 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mallocr.o)
-                0x20001eb0                __malloc_free_list
- .bss.__sf      0x20001eb4      0x138 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
-                0x20001eb4                __sf
- .bss.errno     0x20001fec        0x4 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-reent.o)
-                0x20001fec                errno
+                0x20001ea4        0x4 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mallocr.o)
+                0x20001ea4                __malloc_free_list
+ .bss.__sf      0x20001ea8      0x138 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
+                0x20001ea8                __sf
+ .bss.errno     0x20001fe0        0x4 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-reent.o)
+                0x20001fe0                errno
  .bss.__lock___malloc_recursive_mutex
-                0x20001ff0        0x1 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lock.o)
-                0x20001ff0                __lock___malloc_recursive_mutex
+                0x20001fe4        0x1 C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lock.o)
+                0x20001fe4                __lock___malloc_recursive_mutex
  *(COMMON)
-                0x20001ff4                        . = ALIGN (0x4)
- *fill*         0x20001ff1        0x3 
-                0x20001ff4                        _ebss = .
-                0x20001ff4                        __bss_end__ = _ebss
+                0x20001fe8                        . = ALIGN (0x4)
+ *fill*         0x20001fe5        0x3 
+                0x20001fe8                        _ebss = .
+                0x20001fe8                        __bss_end__ = _ebss
 
 ._user_heap_stack
-                0x20001ff4      0x604
-                0x20001ff8                        . = ALIGN (0x8)
- *fill*         0x20001ff4        0x4 
+                0x20001fe8      0x600
+                0x20001fe8                        . = ALIGN (0x8)
                 [!provide]                        PROVIDE (end = .)
-                0x20001ff8                        PROVIDE (_end = .)
-                0x200021f8                        . = (. + _Min_Heap_Size)
- *fill*         0x20001ff8      0x200 
-                0x200025f8                        . = (. + _Min_Stack_Size)
- *fill*         0x200021f8      0x400 
-                0x200025f8                        . = ALIGN (0x8)
+                0x20001fe8                        PROVIDE (_end = .)
+                0x200021e8                        . = (. + _Min_Heap_Size)
+ *fill*         0x20001fe8      0x200 
+                0x200025e8                        . = (. + _Min_Stack_Size)
+ *fill*         0x200021e8      0x400 
+                0x200025e8                        . = ALIGN (0x8)
 
 /DISCARD/
  libc.a(*)
@@ -6512,67 +6533,67 @@ LOAD C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.exte
 LOAD C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a
 LOAD C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a
 
-.debug_info     0x00000000    0x1a140
- .debug_info    0x00000000     0x23a7 ./Core/Src/main.o
- .debug_info    0x000023a7     0x1059 ./Core/Src/stm32f4xx_hal_msp.o
- .debug_info    0x00003400      0x90f ./Core/Src/stm32f4xx_it.o
- .debug_info    0x00003d0f      0x168 ./Core/Src/sysmem.o
- .debug_info    0x00003e77      0x512 ./Core/Src/system_stm32f4xx.o
- .debug_info    0x00004389       0x30 ./Core/Startup/startup_stm32f407vgtx.o
- .debug_info    0x000043b9      0x944 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.o
- .debug_info    0x00004cfd      0xd8c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o
- .debug_info    0x00005a89      0x8e7 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.o
- .debug_info    0x00006370      0x6c3 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.o
- .debug_info    0x00006a33     0x114c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
- .debug_info    0x00007b7f     0x2415 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.o
- .debug_info    0x00009f94      0xe02 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s.o
- .debug_info    0x0000ad96      0xaae ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s_ex.o
- .debug_info    0x0000b844      0x8c3 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.o
- .debug_info    0x0000c107      0x536 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.o
- .debug_info    0x0000c63d     0x2f4f ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.o
- .debug_info    0x0000f58c     0x1993 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
- .debug_info    0x00010f1f     0x13af ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
- .debug_info    0x000122ce      0xf64 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
- .debug_info    0x00013232      0xdc0 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_mouse.o
- .debug_info    0x00013ff2      0x25d ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_parser.o
- .debug_info    0x0001424f      0xfa9 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
- .debug_info    0x000151f8      0xfaf ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
- .debug_info    0x000161a7      0xc2e ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ioreq.o
- .debug_info    0x00016dd5      0xa91 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_pipes.o
- .debug_info    0x00017866      0xa13 ./USB_HOST/App/usb_host.o
- .debug_info    0x00018279     0x1cef ./USB_HOST/Target/usbh_conf.o
- .debug_info    0x00019f68      0x1d8 ./USB_HOST/Target/usbh_platform.o
+.debug_info     0x00000000    0x1a247
+ .debug_info    0x00000000     0x24ae ./Core/Src/main.o
+ .debug_info    0x000024ae     0x1059 ./Core/Src/stm32f4xx_hal_msp.o
+ .debug_info    0x00003507      0x90f ./Core/Src/stm32f4xx_it.o
+ .debug_info    0x00003e16      0x168 ./Core/Src/sysmem.o
+ .debug_info    0x00003f7e      0x512 ./Core/Src/system_stm32f4xx.o
+ .debug_info    0x00004490       0x30 ./Core/Startup/startup_stm32f407vgtx.o
+ .debug_info    0x000044c0      0x944 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.o
+ .debug_info    0x00004e04      0xd8c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o
+ .debug_info    0x00005b90      0x8e7 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.o
+ .debug_info    0x00006477      0x6c3 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.o
+ .debug_info    0x00006b3a     0x114c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
+ .debug_info    0x00007c86     0x2415 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.o
+ .debug_info    0x0000a09b      0xe02 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s.o
+ .debug_info    0x0000ae9d      0xaae ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s_ex.o
+ .debug_info    0x0000b94b      0x8c3 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.o
+ .debug_info    0x0000c20e      0x536 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.o
+ .debug_info    0x0000c744     0x2f4f ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.o
+ .debug_info    0x0000f693     0x1993 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
+ .debug_info    0x00011026     0x13af ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
+ .debug_info    0x000123d5      0xf64 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
+ .debug_info    0x00013339      0xdc0 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_mouse.o
+ .debug_info    0x000140f9      0x25d ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_parser.o
+ .debug_info    0x00014356      0xfa9 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
+ .debug_info    0x000152ff      0xfaf ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
+ .debug_info    0x000162ae      0xc2e ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ioreq.o
+ .debug_info    0x00016edc      0xa91 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_pipes.o
+ .debug_info    0x0001796d      0xa13 ./USB_HOST/App/usb_host.o
+ .debug_info    0x00018380     0x1cef ./USB_HOST/Target/usbh_conf.o
+ .debug_info    0x0001a06f      0x1d8 ./USB_HOST/Target/usbh_platform.o
 
-.debug_abbrev   0x00000000     0x43d8
- .debug_abbrev  0x00000000      0x408 ./Core/Src/main.o
- .debug_abbrev  0x00000408      0x228 ./Core/Src/stm32f4xx_hal_msp.o
- .debug_abbrev  0x00000630      0x1d2 ./Core/Src/stm32f4xx_it.o
- .debug_abbrev  0x00000802       0xbc ./Core/Src/sysmem.o
- .debug_abbrev  0x000008be      0x11a ./Core/Src/system_stm32f4xx.o
- .debug_abbrev  0x000009d8       0x24 ./Core/Startup/startup_stm32f407vgtx.o
- .debug_abbrev  0x000009fc      0x214 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.o
- .debug_abbrev  0x00000c10      0x31d ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o
- .debug_abbrev  0x00000f2d      0x264 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.o
- .debug_abbrev  0x00001191      0x1d4 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.o
- .debug_abbrev  0x00001365      0x296 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
- .debug_abbrev  0x000015fb      0x2ad ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.o
- .debug_abbrev  0x000018a8      0x25d ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s.o
- .debug_abbrev  0x00001b05      0x276 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s_ex.o
- .debug_abbrev  0x00001d7b      0x2b7 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.o
- .debug_abbrev  0x00002032      0x1b0 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.o
- .debug_abbrev  0x000021e2      0x30e ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.o
- .debug_abbrev  0x000024f0      0x2b3 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
- .debug_abbrev  0x000027a3      0x37e ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
- .debug_abbrev  0x00002b21      0x2e2 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
- .debug_abbrev  0x00002e03      0x2b4 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_mouse.o
- .debug_abbrev  0x000030b7       0xee ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_parser.o
- .debug_abbrev  0x000031a5      0x32a ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
- .debug_abbrev  0x000034cf      0x2ff ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
- .debug_abbrev  0x000037ce      0x245 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ioreq.o
- .debug_abbrev  0x00003a13      0x281 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_pipes.o
- .debug_abbrev  0x00003c94      0x26e ./USB_HOST/App/usb_host.o
- .debug_abbrev  0x00003f02      0x3c2 ./USB_HOST/Target/usbh_conf.o
- .debug_abbrev  0x000042c4      0x114 ./USB_HOST/Target/usbh_platform.o
+.debug_abbrev   0x00000000     0x43d9
+ .debug_abbrev  0x00000000      0x409 ./Core/Src/main.o
+ .debug_abbrev  0x00000409      0x228 ./Core/Src/stm32f4xx_hal_msp.o
+ .debug_abbrev  0x00000631      0x1d2 ./Core/Src/stm32f4xx_it.o
+ .debug_abbrev  0x00000803       0xbc ./Core/Src/sysmem.o
+ .debug_abbrev  0x000008bf      0x11a ./Core/Src/system_stm32f4xx.o
+ .debug_abbrev  0x000009d9       0x24 ./Core/Startup/startup_stm32f407vgtx.o
+ .debug_abbrev  0x000009fd      0x214 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.o
+ .debug_abbrev  0x00000c11      0x31d ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o
+ .debug_abbrev  0x00000f2e      0x264 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.o
+ .debug_abbrev  0x00001192      0x1d4 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.o
+ .debug_abbrev  0x00001366      0x296 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
+ .debug_abbrev  0x000015fc      0x2ad ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.o
+ .debug_abbrev  0x000018a9      0x25d ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s.o
+ .debug_abbrev  0x00001b06      0x276 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s_ex.o
+ .debug_abbrev  0x00001d7c      0x2b7 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.o
+ .debug_abbrev  0x00002033      0x1b0 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.o
+ .debug_abbrev  0x000021e3      0x30e ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.o
+ .debug_abbrev  0x000024f1      0x2b3 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
+ .debug_abbrev  0x000027a4      0x37e ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
+ .debug_abbrev  0x00002b22      0x2e2 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
+ .debug_abbrev  0x00002e04      0x2b4 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_mouse.o
+ .debug_abbrev  0x000030b8       0xee ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_parser.o
+ .debug_abbrev  0x000031a6      0x32a ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
+ .debug_abbrev  0x000034d0      0x2ff ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
+ .debug_abbrev  0x000037cf      0x245 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ioreq.o
+ .debug_abbrev  0x00003a14      0x281 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_pipes.o
+ .debug_abbrev  0x00003c95      0x26e ./USB_HOST/App/usb_host.o
+ .debug_abbrev  0x00003f03      0x3c2 ./USB_HOST/Target/usbh_conf.o
+ .debug_abbrev  0x000042c5      0x114 ./USB_HOST/Target/usbh_platform.o
 
 .debug_aranges  0x00000000     0x12f0
  .debug_aranges
@@ -6695,182 +6716,182 @@ LOAD C:/ST/STM32CubeIDE_2.1.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.exte
  .debug_rnglists
                 0x00000e76       0x13 ./USB_HOST/Target/usbh_platform.o
 
-.debug_macro    0x00000000    0x25382
- .debug_macro   0x00000000      0x403 ./Core/Src/main.o
- .debug_macro   0x00000403      0xad8 ./Core/Src/main.o
- .debug_macro   0x00000edb      0x2a7 ./Core/Src/main.o
- .debug_macro   0x00001182       0x2e ./Core/Src/main.o
- .debug_macro   0x000011b0       0x2f ./Core/Src/main.o
- .debug_macro   0x000011df       0x22 ./Core/Src/main.o
- .debug_macro   0x00001201       0x8e ./Core/Src/main.o
- .debug_macro   0x0000128f       0x51 ./Core/Src/main.o
- .debug_macro   0x000012e0      0x103 ./Core/Src/main.o
- .debug_macro   0x000013e3       0x6a ./Core/Src/main.o
- .debug_macro   0x0000144d      0x1df ./Core/Src/main.o
- .debug_macro   0x0000162c       0x1c ./Core/Src/main.o
- .debug_macro   0x00001648       0x22 ./Core/Src/main.o
- .debug_macro   0x0000166a       0xfb ./Core/Src/main.o
- .debug_macro   0x00001765     0x1011 ./Core/Src/main.o
- .debug_macro   0x00002776      0x11f ./Core/Src/main.o
- .debug_macro   0x00002895    0x15ea5 ./Core/Src/main.o
- .debug_macro   0x0001873a       0x6d ./Core/Src/main.o
- .debug_macro   0x000187a7     0x3693 ./Core/Src/main.o
- .debug_macro   0x0001be3a      0x190 ./Core/Src/main.o
- .debug_macro   0x0001bfca       0x5c ./Core/Src/main.o
- .debug_macro   0x0001c026      0x980 ./Core/Src/main.o
- .debug_macro   0x0001c9a6      0x9e9 ./Core/Src/main.o
- .debug_macro   0x0001d38f      0x115 ./Core/Src/main.o
- .debug_macro   0x0001d4a4      0x13e ./Core/Src/main.o
- .debug_macro   0x0001d5e2       0xa5 ./Core/Src/main.o
- .debug_macro   0x0001d687      0x174 ./Core/Src/main.o
- .debug_macro   0x0001d7fb      0x287 ./Core/Src/main.o
- .debug_macro   0x0001da82       0x5f ./Core/Src/main.o
- .debug_macro   0x0001dae1      0x236 ./Core/Src/main.o
- .debug_macro   0x0001dd17      0x12c ./Core/Src/main.o
- .debug_macro   0x0001de43      0x21e ./Core/Src/main.o
- .debug_macro   0x0001e061       0x2e ./Core/Src/main.o
- .debug_macro   0x0001e08f      0x1b5 ./Core/Src/main.o
- .debug_macro   0x0001e244       0xd6 ./Core/Src/main.o
- .debug_macro   0x0001e31a      0x1a7 ./Core/Src/main.o
- .debug_macro   0x0001e4c1       0x46 ./Core/Src/main.o
- .debug_macro   0x0001e507       0x4a ./Core/Src/main.o
- .debug_macro   0x0001e551      0x127 ./Core/Src/main.o
- .debug_macro   0x0001e678       0x7e ./Core/Src/main.o
- .debug_macro   0x0001e6f6       0x89 ./Core/Src/main.o
- .debug_macro   0x0001e77f      0x2aa ./Core/Src/main.o
- .debug_macro   0x0001ea29      0x293 ./Core/Src/main.o
- .debug_macro   0x0001ecbc       0x98 ./Core/Src/main.o
- .debug_macro   0x0001ed54      0x12d ./Core/Src/main.o
- .debug_macro   0x0001ee81       0x1c ./Core/Src/main.o
- .debug_macro   0x0001ee9d       0x61 ./Core/Src/main.o
- .debug_macro   0x0001eefe       0x2a ./Core/Src/main.o
- .debug_macro   0x0001ef28       0x43 ./Core/Src/main.o
- .debug_macro   0x0001ef6b       0x34 ./Core/Src/main.o
- .debug_macro   0x0001ef9f       0x16 ./Core/Src/main.o
- .debug_macro   0x0001efb5       0x3c ./Core/Src/main.o
- .debug_macro   0x0001eff1      0x364 ./Core/Src/main.o
- .debug_macro   0x0001f355       0x10 ./Core/Src/main.o
- .debug_macro   0x0001f365       0x16 ./Core/Src/main.o
- .debug_macro   0x0001f37b       0x4a ./Core/Src/main.o
- .debug_macro   0x0001f3c5       0x34 ./Core/Src/main.o
- .debug_macro   0x0001f3f9       0x10 ./Core/Src/main.o
- .debug_macro   0x0001f409       0x58 ./Core/Src/main.o
- .debug_macro   0x0001f461       0x8e ./Core/Src/main.o
- .debug_macro   0x0001f4ef       0x1c ./Core/Src/main.o
- .debug_macro   0x0001f50b      0x17e ./Core/Src/main.o
- .debug_macro   0x0001f689       0x16 ./Core/Src/main.o
- .debug_macro   0x0001f69f       0x16 ./Core/Src/main.o
- .debug_macro   0x0001f6b5      0x146 ./Core/Src/main.o
- .debug_macro   0x0001f7fb       0x16 ./Core/Src/main.o
- .debug_macro   0x0001f811       0x16 ./Core/Src/main.o
- .debug_macro   0x0001f827       0x29 ./Core/Src/main.o
- .debug_macro   0x0001f850       0x16 ./Core/Src/main.o
- .debug_macro   0x0001f866       0x20 ./Core/Src/main.o
- .debug_macro   0x0001f886       0x73 ./Core/Src/main.o
- .debug_macro   0x0001f8f9      0x23a ./Core/Src/main.o
- .debug_macro   0x0001fb33       0x2e ./Core/Src/main.o
- .debug_macro   0x0001fb61       0x2e ./Core/Src/main.o
- .debug_macro   0x0001fb8f       0x28 ./Core/Src/main.o
- .debug_macro   0x0001fbb7      0x5bf ./Core/Src/main.o
- .debug_macro   0x00020176      0x12f ./Core/Src/main.o
- .debug_macro   0x000202a5      0x19b ./Core/Src/main.o
- .debug_macro   0x00020440      0x215 ./Core/Src/stm32f4xx_hal_msp.o
- .debug_macro   0x00020655      0x21f ./Core/Src/stm32f4xx_it.o
- .debug_macro   0x00020874      0x112 ./Core/Src/sysmem.o
- .debug_macro   0x00020986      0x23c ./Core/Src/sysmem.o
- .debug_macro   0x00020bc2      0x206 ./Core/Src/system_stm32f4xx.o
- .debug_macro   0x00020dc8      0x266 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.o
- .debug_macro   0x0002102e      0x206 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o
- .debug_macro   0x00021234      0x20c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.o
- .debug_macro   0x00021440      0x20c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.o
- .debug_macro   0x0002164c      0x206 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
- .debug_macro   0x00021852      0x254 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.o
- .debug_macro   0x00021aa6      0x20e ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s.o
- .debug_macro   0x00021cb4      0x206 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s_ex.o
- .debug_macro   0x00021eba      0x22a ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.o
- .debug_macro   0x000220e4      0x206 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.o
- .debug_macro   0x000222ea      0x207 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.o
- .debug_macro   0x000224f1      0x206 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
- .debug_macro   0x000226f7      0x3e1 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
- .debug_macro   0x00022ad8       0x9e ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
- .debug_macro   0x00022b76      0x112 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
- .debug_macro   0x00022c88       0x56 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
- .debug_macro   0x00022cde      0x255 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
- .debug_macro   0x00022f33      0x41d ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
- .debug_macro   0x00023350      0x3e5 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_mouse.o
- .debug_macro   0x00023735      0x3e1 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_parser.o
- .debug_macro   0x00023b16      0x3aa ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
- .debug_macro   0x00023ec0      0x3a2 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
- .debug_macro   0x00024262       0x28 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
- .debug_macro   0x0002428a      0x39c ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ioreq.o
- .debug_macro   0x00024626      0x39c ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_pipes.o
- .debug_macro   0x000249c2      0x3d8 ./USB_HOST/App/usb_host.o
- .debug_macro   0x00024d9a       0x22 ./USB_HOST/App/usb_host.o
- .debug_macro   0x00024dbc      0x3ac ./USB_HOST/Target/usbh_conf.o
- .debug_macro   0x00025168      0x21a ./USB_HOST/Target/usbh_platform.o
+.debug_macro    0x00000000    0x2538e
+ .debug_macro   0x00000000      0x40f ./Core/Src/main.o
+ .debug_macro   0x0000040f      0xad8 ./Core/Src/main.o
+ .debug_macro   0x00000ee7      0x2a7 ./Core/Src/main.o
+ .debug_macro   0x0000118e       0x2e ./Core/Src/main.o
+ .debug_macro   0x000011bc       0x2f ./Core/Src/main.o
+ .debug_macro   0x000011eb       0x22 ./Core/Src/main.o
+ .debug_macro   0x0000120d       0x8e ./Core/Src/main.o
+ .debug_macro   0x0000129b       0x51 ./Core/Src/main.o
+ .debug_macro   0x000012ec      0x103 ./Core/Src/main.o
+ .debug_macro   0x000013ef       0x6a ./Core/Src/main.o
+ .debug_macro   0x00001459      0x1df ./Core/Src/main.o
+ .debug_macro   0x00001638       0x1c ./Core/Src/main.o
+ .debug_macro   0x00001654       0x22 ./Core/Src/main.o
+ .debug_macro   0x00001676       0xfb ./Core/Src/main.o
+ .debug_macro   0x00001771     0x1011 ./Core/Src/main.o
+ .debug_macro   0x00002782      0x11f ./Core/Src/main.o
+ .debug_macro   0x000028a1    0x15ea5 ./Core/Src/main.o
+ .debug_macro   0x00018746       0x6d ./Core/Src/main.o
+ .debug_macro   0x000187b3     0x3693 ./Core/Src/main.o
+ .debug_macro   0x0001be46      0x190 ./Core/Src/main.o
+ .debug_macro   0x0001bfd6       0x5c ./Core/Src/main.o
+ .debug_macro   0x0001c032      0x980 ./Core/Src/main.o
+ .debug_macro   0x0001c9b2      0x9e9 ./Core/Src/main.o
+ .debug_macro   0x0001d39b      0x115 ./Core/Src/main.o
+ .debug_macro   0x0001d4b0      0x13e ./Core/Src/main.o
+ .debug_macro   0x0001d5ee       0xa5 ./Core/Src/main.o
+ .debug_macro   0x0001d693      0x174 ./Core/Src/main.o
+ .debug_macro   0x0001d807      0x287 ./Core/Src/main.o
+ .debug_macro   0x0001da8e       0x5f ./Core/Src/main.o
+ .debug_macro   0x0001daed      0x236 ./Core/Src/main.o
+ .debug_macro   0x0001dd23      0x12c ./Core/Src/main.o
+ .debug_macro   0x0001de4f      0x21e ./Core/Src/main.o
+ .debug_macro   0x0001e06d       0x2e ./Core/Src/main.o
+ .debug_macro   0x0001e09b      0x1b5 ./Core/Src/main.o
+ .debug_macro   0x0001e250       0xd6 ./Core/Src/main.o
+ .debug_macro   0x0001e326      0x1a7 ./Core/Src/main.o
+ .debug_macro   0x0001e4cd       0x46 ./Core/Src/main.o
+ .debug_macro   0x0001e513       0x4a ./Core/Src/main.o
+ .debug_macro   0x0001e55d      0x127 ./Core/Src/main.o
+ .debug_macro   0x0001e684       0x7e ./Core/Src/main.o
+ .debug_macro   0x0001e702       0x89 ./Core/Src/main.o
+ .debug_macro   0x0001e78b      0x2aa ./Core/Src/main.o
+ .debug_macro   0x0001ea35      0x293 ./Core/Src/main.o
+ .debug_macro   0x0001ecc8       0x98 ./Core/Src/main.o
+ .debug_macro   0x0001ed60      0x12d ./Core/Src/main.o
+ .debug_macro   0x0001ee8d       0x1c ./Core/Src/main.o
+ .debug_macro   0x0001eea9       0x61 ./Core/Src/main.o
+ .debug_macro   0x0001ef0a       0x2a ./Core/Src/main.o
+ .debug_macro   0x0001ef34       0x43 ./Core/Src/main.o
+ .debug_macro   0x0001ef77       0x34 ./Core/Src/main.o
+ .debug_macro   0x0001efab       0x16 ./Core/Src/main.o
+ .debug_macro   0x0001efc1       0x3c ./Core/Src/main.o
+ .debug_macro   0x0001effd      0x364 ./Core/Src/main.o
+ .debug_macro   0x0001f361       0x10 ./Core/Src/main.o
+ .debug_macro   0x0001f371       0x16 ./Core/Src/main.o
+ .debug_macro   0x0001f387       0x4a ./Core/Src/main.o
+ .debug_macro   0x0001f3d1       0x34 ./Core/Src/main.o
+ .debug_macro   0x0001f405       0x10 ./Core/Src/main.o
+ .debug_macro   0x0001f415       0x58 ./Core/Src/main.o
+ .debug_macro   0x0001f46d       0x8e ./Core/Src/main.o
+ .debug_macro   0x0001f4fb       0x1c ./Core/Src/main.o
+ .debug_macro   0x0001f517      0x17e ./Core/Src/main.o
+ .debug_macro   0x0001f695       0x16 ./Core/Src/main.o
+ .debug_macro   0x0001f6ab       0x16 ./Core/Src/main.o
+ .debug_macro   0x0001f6c1      0x146 ./Core/Src/main.o
+ .debug_macro   0x0001f807       0x16 ./Core/Src/main.o
+ .debug_macro   0x0001f81d       0x16 ./Core/Src/main.o
+ .debug_macro   0x0001f833       0x29 ./Core/Src/main.o
+ .debug_macro   0x0001f85c       0x16 ./Core/Src/main.o
+ .debug_macro   0x0001f872       0x20 ./Core/Src/main.o
+ .debug_macro   0x0001f892       0x73 ./Core/Src/main.o
+ .debug_macro   0x0001f905      0x23a ./Core/Src/main.o
+ .debug_macro   0x0001fb3f       0x2e ./Core/Src/main.o
+ .debug_macro   0x0001fb6d       0x2e ./Core/Src/main.o
+ .debug_macro   0x0001fb9b       0x28 ./Core/Src/main.o
+ .debug_macro   0x0001fbc3      0x5bf ./Core/Src/main.o
+ .debug_macro   0x00020182      0x12f ./Core/Src/main.o
+ .debug_macro   0x000202b1      0x19b ./Core/Src/main.o
+ .debug_macro   0x0002044c      0x215 ./Core/Src/stm32f4xx_hal_msp.o
+ .debug_macro   0x00020661      0x21f ./Core/Src/stm32f4xx_it.o
+ .debug_macro   0x00020880      0x112 ./Core/Src/sysmem.o
+ .debug_macro   0x00020992      0x23c ./Core/Src/sysmem.o
+ .debug_macro   0x00020bce      0x206 ./Core/Src/system_stm32f4xx.o
+ .debug_macro   0x00020dd4      0x266 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.o
+ .debug_macro   0x0002103a      0x206 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o
+ .debug_macro   0x00021240      0x20c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.o
+ .debug_macro   0x0002144c      0x20c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.o
+ .debug_macro   0x00021658      0x206 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
+ .debug_macro   0x0002185e      0x254 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.o
+ .debug_macro   0x00021ab2      0x20e ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s.o
+ .debug_macro   0x00021cc0      0x206 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s_ex.o
+ .debug_macro   0x00021ec6      0x22a ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.o
+ .debug_macro   0x000220f0      0x206 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.o
+ .debug_macro   0x000222f6      0x207 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.o
+ .debug_macro   0x000224fd      0x206 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
+ .debug_macro   0x00022703      0x3e1 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
+ .debug_macro   0x00022ae4       0x9e ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
+ .debug_macro   0x00022b82      0x112 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
+ .debug_macro   0x00022c94       0x56 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
+ .debug_macro   0x00022cea      0x255 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
+ .debug_macro   0x00022f3f      0x41d ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
+ .debug_macro   0x0002335c      0x3e5 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_mouse.o
+ .debug_macro   0x00023741      0x3e1 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_parser.o
+ .debug_macro   0x00023b22      0x3aa ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
+ .debug_macro   0x00023ecc      0x3a2 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
+ .debug_macro   0x0002426e       0x28 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
+ .debug_macro   0x00024296      0x39c ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ioreq.o
+ .debug_macro   0x00024632      0x39c ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_pipes.o
+ .debug_macro   0x000249ce      0x3d8 ./USB_HOST/App/usb_host.o
+ .debug_macro   0x00024da6       0x22 ./USB_HOST/App/usb_host.o
+ .debug_macro   0x00024dc8      0x3ac ./USB_HOST/Target/usbh_conf.o
+ .debug_macro   0x00025174      0x21a ./USB_HOST/Target/usbh_platform.o
 
-.debug_line     0x00000000    0x1c703
- .debug_line    0x00000000      0xf9a ./Core/Src/main.o
- .debug_line    0x00000f9a      0x8e5 ./Core/Src/stm32f4xx_hal_msp.o
- .debug_line    0x0000187f      0x887 ./Core/Src/stm32f4xx_it.o
- .debug_line    0x00002106      0x58d ./Core/Src/sysmem.o
- .debug_line    0x00002693      0x81e ./Core/Src/system_stm32f4xx.o
- .debug_line    0x00002eb1       0x7a ./Core/Startup/startup_stm32f407vgtx.o
- .debug_line    0x00002f2b      0xa9d ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.o
- .debug_line    0x000039c8      0xd6a ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o
- .debug_line    0x00004732     0x1006 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.o
- .debug_line    0x00005738      0xbef ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.o
- .debug_line    0x00006327     0x1640 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
- .debug_line    0x00007967     0x3b47 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.o
- .debug_line    0x0000b4ae     0x13f2 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s.o
- .debug_line    0x0000c8a0     0x12f2 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s_ex.o
- .debug_line    0x0000db92      0xea9 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.o
- .debug_line    0x0000ea3b      0xb09 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.o
- .debug_line    0x0000f544     0x25e2 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.o
- .debug_line    0x00011b26     0x1dd4 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
- .debug_line    0x000138fa     0x108d ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
- .debug_line    0x00014987      0xc55 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
- .debug_line    0x000155dc      0xbad ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_mouse.o
- .debug_line    0x00016189      0xc96 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_parser.o
- .debug_line    0x00016e1f     0x11bb ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
- .debug_line    0x00017fda     0x1133 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
- .debug_line    0x0001910d      0xb08 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ioreq.o
- .debug_line    0x00019c15      0xab5 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_pipes.o
- .debug_line    0x0001a6ca      0xad0 ./USB_HOST/App/usb_host.o
- .debug_line    0x0001b19a      0xd8e ./USB_HOST/Target/usbh_conf.o
- .debug_line    0x0001bf28      0x7db ./USB_HOST/Target/usbh_platform.o
+.debug_line     0x00000000    0x1c7af
+ .debug_line    0x00000000     0x1046 ./Core/Src/main.o
+ .debug_line    0x00001046      0x8e5 ./Core/Src/stm32f4xx_hal_msp.o
+ .debug_line    0x0000192b      0x887 ./Core/Src/stm32f4xx_it.o
+ .debug_line    0x000021b2      0x58d ./Core/Src/sysmem.o
+ .debug_line    0x0000273f      0x81e ./Core/Src/system_stm32f4xx.o
+ .debug_line    0x00002f5d       0x7a ./Core/Startup/startup_stm32f407vgtx.o
+ .debug_line    0x00002fd7      0xa9d ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.o
+ .debug_line    0x00003a74      0xd6a ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o
+ .debug_line    0x000047de     0x1006 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.o
+ .debug_line    0x000057e4      0xbef ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.o
+ .debug_line    0x000063d3     0x1640 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
+ .debug_line    0x00007a13     0x3b47 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.o
+ .debug_line    0x0000b55a     0x13f2 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s.o
+ .debug_line    0x0000c94c     0x12f2 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s_ex.o
+ .debug_line    0x0000dc3e      0xea9 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.o
+ .debug_line    0x0000eae7      0xb09 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.o
+ .debug_line    0x0000f5f0     0x25e2 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.o
+ .debug_line    0x00011bd2     0x1dd4 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
+ .debug_line    0x000139a6     0x108d ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
+ .debug_line    0x00014a33      0xc55 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
+ .debug_line    0x00015688      0xbad ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_mouse.o
+ .debug_line    0x00016235      0xc96 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_parser.o
+ .debug_line    0x00016ecb     0x11bb ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
+ .debug_line    0x00018086     0x1133 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
+ .debug_line    0x000191b9      0xb08 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ioreq.o
+ .debug_line    0x00019cc1      0xab5 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_pipes.o
+ .debug_line    0x0001a776      0xad0 ./USB_HOST/App/usb_host.o
+ .debug_line    0x0001b246      0xd8e ./USB_HOST/Target/usbh_conf.o
+ .debug_line    0x0001bfd4      0x7db ./USB_HOST/Target/usbh_platform.o
 
-.debug_str      0x00000000    0xcea3e
- .debug_str     0x00000000    0xcea3e ./Core/Src/main.o
-                              0xc93ee (size before relaxing)
- .debug_str     0x000cea3e    0xc1a2e ./Core/Src/stm32f4xx_hal_msp.o
- .debug_str     0x000cea3e    0xc1659 ./Core/Src/stm32f4xx_it.o
- .debug_str     0x000cea3e     0x770b ./Core/Src/sysmem.o
- .debug_str     0x000cea3e    0xc100e ./Core/Src/system_stm32f4xx.o
- .debug_str     0x000cea3e       0x83 ./Core/Startup/startup_stm32f407vgtx.o
- .debug_str     0x000cea3e    0xc1b92 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.o
- .debug_str     0x000cea3e    0xc190e ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o
- .debug_str     0x000cea3e    0xc1428 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.o
- .debug_str     0x000cea3e    0xc1189 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.o
- .debug_str     0x000cea3e    0xc18f6 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
- .debug_str     0x000cea3e    0xc202c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.o
- .debug_str     0x000cea3e    0xc15ff ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s.o
- .debug_str     0x000cea3e    0xc1501 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s_ex.o
- .debug_str     0x000cea3e    0xc1442 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.o
- .debug_str     0x000cea3e    0xc1160 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.o
- .debug_str     0x000cea3e    0xc1a23 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.o
- .debug_str     0x000cea3e    0xc19c7 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
- .debug_str     0x000cea3e    0xc8ab4 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
- .debug_str     0x000cea3e    0xc8959 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
- .debug_str     0x000cea3e    0xc87df ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_mouse.o
- .debug_str     0x000cea3e    0xc7cd2 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_parser.o
- .debug_str     0x000cea3e    0xc6420 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
- .debug_str     0x000cea3e    0xc63cf ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
- .debug_str     0x000cea3e    0xc61c2 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ioreq.o
- .debug_str     0x000cea3e    0xc6158 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_pipes.o
- .debug_str     0x000cea3e    0xc7857 ./USB_HOST/App/usb_host.o
- .debug_str     0x000cea3e    0xc70d4 ./USB_HOST/Target/usbh_conf.o
- .debug_str     0x000cea3e    0xc0f1d ./USB_HOST/Target/usbh_platform.o
+.debug_str      0x00000000    0xceaf2
+ .debug_str     0x00000000    0xceaf2 ./Core/Src/main.o
+                              0xc94c3 (size before relaxing)
+ .debug_str     0x000ceaf2    0xc1a2e ./Core/Src/stm32f4xx_hal_msp.o
+ .debug_str     0x000ceaf2    0xc1659 ./Core/Src/stm32f4xx_it.o
+ .debug_str     0x000ceaf2     0x770b ./Core/Src/sysmem.o
+ .debug_str     0x000ceaf2    0xc100e ./Core/Src/system_stm32f4xx.o
+ .debug_str     0x000ceaf2       0x83 ./Core/Startup/startup_stm32f407vgtx.o
+ .debug_str     0x000ceaf2    0xc1b92 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.o
+ .debug_str     0x000ceaf2    0xc190e ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o
+ .debug_str     0x000ceaf2    0xc1428 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.o
+ .debug_str     0x000ceaf2    0xc1189 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.o
+ .debug_str     0x000ceaf2    0xc18f6 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_hcd.o
+ .debug_str     0x000ceaf2    0xc202c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.o
+ .debug_str     0x000ceaf2    0xc15ff ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s.o
+ .debug_str     0x000ceaf2    0xc1501 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2s_ex.o
+ .debug_str     0x000ceaf2    0xc1442 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.o
+ .debug_str     0x000ceaf2    0xc1160 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.o
+ .debug_str     0x000ceaf2    0xc1a23 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.o
+ .debug_str     0x000ceaf2    0xc19c7 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.o
+ .debug_str     0x000ceaf2    0xc8ab4 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid.o
+ .debug_str     0x000ceaf2    0xc8959 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_keybd.o
+ .debug_str     0x000ceaf2    0xc87df ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_mouse.o
+ .debug_str     0x000ceaf2    0xc7cd2 ./Middlewares/ST/STM32_USB_Host_Library/Class/HID/Src/usbh_hid_parser.o
+ .debug_str     0x000ceaf2    0xc6420 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_core.o
+ .debug_str     0x000ceaf2    0xc63cf ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.o
+ .debug_str     0x000ceaf2    0xc61c2 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ioreq.o
+ .debug_str     0x000ceaf2    0xc6158 ./Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_pipes.o
+ .debug_str     0x000ceaf2    0xc7857 ./USB_HOST/App/usb_host.o
+ .debug_str     0x000ceaf2    0xc70d4 ./USB_HOST/Target/usbh_conf.o
+ .debug_str     0x000ceaf2    0xc0f1d ./USB_HOST/Target/usbh_platform.o
 
 .comment        0x00000000       0x43
  .comment       0x00000000       0x43 ./Core/Src/main.o
