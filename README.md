@@ -22,7 +22,7 @@ Synthesized voices are mixed, normalized, and written into a 512-sample ping-pon
 - Languages: C (Embedded C)
 - STM32F407VG MCU (STM32 Discovery Board)
 - CS43L22 Stereo Audio DAC 
-- Peripherals: I2S3 (Audio Stream), DMA1 (TX Stream), I2C1 (DAC Control), USB OTG FS (Host Mode)
+- Peripherals: I2S (Audio Stream), DMA1 (TX Stream), I2C (DAC Control), USB OTG FS (Host Mode)
 - Software Libraries: STM32 HAL, STM32 USB Host Library (HID Class)
 
 ## Additional Resources
