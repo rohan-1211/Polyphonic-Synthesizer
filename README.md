@@ -2,7 +2,8 @@
 
 This project interfaces a standard USB HID keyboard with an STM32 ARM Cortex-M4 microcontroller (STM32 Discovery Board) to create a real-time, 6-voice polyphonic synthesizer capable of low-latency audio generation, dynamic voice allocation, and pattern sequencing. It imitates a set of 12 keys used for an octave on a piano (7 white keys, 5 black keys).
 
-<img width="992" height="597" alt="image" src="https://github.com/user-attachments/assets/b95469d1-d263-4544-af1d-274299bccb92" />
+<img width="1060" height="602" alt="image" src="https://github.com/user-attachments/assets/a7d90007-4612-47d5-a525-99b9464a6531" />
+
 
 ## Overview
 
