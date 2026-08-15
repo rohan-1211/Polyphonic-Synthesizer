@@ -10,6 +10,9 @@ The system captures USB HID keyboard reports in real time to trigger polyphonic 
 
 Synthesized voices are mixed, normalized, and written into a 512-sample ping-pong RAM buffer. A DMA (direct memory access) controller streams audio continuously over I2S to an onboard CS43L22 stereo DAC configured via an I2C driver.
 
+<img width="992" height="597" alt="image" src="https://github.com/user-attachments/assets/b95469d1-d263-4544-af1d-274299bccb92" />
+
+
 ## Features
 
 - USB Host HID Interface: Utilizes the STM32 host library to manage the keyboard as a primary input peripheral, tracking simultaneous key presses and note release events.
