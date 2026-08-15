@@ -34,6 +34,5 @@ Synthesized voices are mixed, normalized, and written into a 512-sample ping-pon
 
 ## Additional Resources
 
-- [Final Report]()
 - [Discovery Board User Manual](https://www.st.com/resource/en/user_manual/um1472-discovery-kit-with-stm32f407vg-mcu-stmicroelectronics.pdf)
 - [CS43L22 Datasheet](https://statics.cirrus.com/pubs/proDatasheet/CS43L22_F2.pdf)
